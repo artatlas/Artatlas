@@ -4,6 +4,1539 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Artatlas — Every Opportunity. Every Exhibition.</title>
+<meta name="description" content="Artatlas curates the world's best art exhibitions and opportunities for artists — residencies, grants, open calls and the exhibitions worth travelling for — plus plain-language legal guides for artists.">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://artatlas.world">
+<meta property="og:title" content="Artatlas — Every Opportunity. Every Exhibition.">
+<meta property="og:description" content="The best art opportunities and exhibitions, curated weekly. Residencies, grants, open calls and shows worth travelling for.">
+<meta property="og:image" content="https://artatlas.world/og.jpg">
+<meta property="og:site_name" content="Artatlas">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Artatlas — Every Opportunity. Every Exhibition.">
+<meta name="twitter:description" content="The best art opportunities and exhibitions, curated weekly.">
+<meta name="twitter:image" content="https://artatlas.world/og.jpg">
+
+<!-- Canonical -->
+<link rel="canonical" href="https://artatlas.world">
+
+<!-- Favicon -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%233a0c0c'/><text y='.9em' font-size='80' font-family='Georgia' font-style='italic' fill='%23e8ddd0' x='10'>A</text></svg>">
+
+<!-- Preconnect -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%233a0c0c'/%3E%3Ctext y='.9em' font-size='80' font-family='Georgia' font-style='italic' fill='%23e8ddd0' x='10'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,500&family=EB+Garamond:ital,wght@0,400;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:#ede5d8;color:#14264f;font-family:'EB Garamond',Georgia,serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;height:60px;display:flex;align-items:center;justify-content:space-between;padding:0 40px;background:rgba(232,221,208,0.97);border-bottom:1px solid rgba(20,38,79,0.12);backdrop-filter:blur(8px)}
+.nav-logo{font-size:22px;font-style:italic;letter-spacing:-0.01em;cursor:pointer;color:#14264f;font-family:'Cormorant Garamond',Georgia,serif;font-weight:300}
+.nav-links{display:flex;gap:36px;align-items:center}
+.nav-link{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#4f6190;cursor:pointer;transition:color 0.2s}
+.nav-link:hover,.nav-link.active{color:#14264f}
+.nav-link span{pointer-events:none}
+.nl-short{display:none}
+@media(max-width:600px){
+  nav{padding:0 16px}
+  .nav-links{gap:14px}
+  .nav-link{font-size:8px;letter-spacing:0.08em}
+  #nl-home{display:none}
+  .nl-long{display:none}
+  .nl-short{display:inline}
+  .hero-stats{width:100%;margin-top:56px}
+  .hero-stats{flex-wrap:wrap;row-gap:24px}
+  .hero-stat{flex:0 0 50% !important;padding:0 8px !important;border-right:none !important}
+  .hero-stat-n{font-size:28px}
+}
+
+/* ── HERO ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:120px 40px 80px;background:#e6e9f0;position:relative;overflow:hidden}
+.hero-pattern{position:absolute;inset:0;opacity:0.06;pointer-events:none}
+.hero-eyebrow{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.3em;text-transform:uppercase;color:rgba(20,38,79,0.45);margin-bottom:32px;animation:fadeup 1.2s ease both}
+.hero-title{font-size:clamp(72px,14vw,180px);font-style:italic;font-weight:300;color:#14264f;font-family:'Cormorant Garamond',Georgia,serif;line-height:0.9;letter-spacing:-0.02em;animation:fadeup 1.2s 0.15s ease both}
+.hero-rule{width:40px;height:1px;background:rgba(20,38,79,0.3);margin:36px auto;animation:fadeup 1.2s 0.3s ease both}
+.hero-sub{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:rgba(20,38,79,0.4);animation:fadeup 1.2s 0.45s ease both}
+.hero-ctas{display:flex;gap:16px;margin-top:52px;flex-wrap:wrap;justify-content:center;animation:fadeup 1.2s 0.6s ease both}
+.hero-btn{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;padding:14px 32px;cursor:pointer;transition:all 0.3s}
+.hero-btn.primary{background:transparent;border:1px solid rgba(20,38,79,0.5);color:#14264f}
+.hero-btn.primary:hover{background:rgba(20,38,79,0.06)}
+.hero-btn.secondary{background:transparent;border:1px solid rgba(20,38,79,0.2);color:rgba(20,38,79,0.45)}
+.hero-btn.secondary:hover{border-color:rgba(20,38,79,0.4);color:#14264f}
+.hero-stats{display:flex;gap:0;margin-top:80px;border-top:1px solid rgba(20,38,79,0.12);padding-top:36px;animation:fadeup 1.2s 0.75s ease both}
+.hero-stat{flex:1;text-align:center;padding:0 24px;border-right:1px solid rgba(20,38,79,0.1)}
+.hero-stat:last-child{border-right:none}
+.hero-stat-n{font-size:32px;font-style:italic;color:#14264f;line-height:1}
+.hero-stat-l{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;color:rgba(20,38,79,0.35);margin-top:6px}
+@keyframes fadeup{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:600px){.hero{padding:100px 24px 60px}.hero-stats{gap:0}.hero-stat{padding:0 12px}}
+
+/* ── SECTION WRAPPER ── */
+.section{padding:100px 0}
+.section.cream{background:#ede5d8}
+.section.white{background:#f5efe6}
+.section.oxblood{background:#14264f}
+.inner{max-width:1100px;margin:0 auto;padding:0 40px}
+@media(max-width:600px){.inner{padding:0 24px}.section{padding:60px 0}}
+
+/* ── SECTION LABEL ── */
+.s-label{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#6f7fa8;margin-bottom:56px;display:flex;align-items:center;gap:16px}
+.s-label::after{content:'';flex:1;height:1px;background:rgba(20,38,79,0.15)}
+
+/* ── EXHIBITIONS — EDITORIAL STACK ── */
+.exh-list{display:flex;flex-direction:column;gap:0}
+.exh-row{display:grid;grid-template-columns:1fr 2fr 1fr;align-items:start;padding:40px 0;border-bottom:1px solid rgba(20,38,79,0.12);cursor:pointer;transition:all 0.3s;position:relative;gap:32px}
+.exh-row:first-child{border-top:1px solid rgba(20,38,79,0.12)}
+.exh-row:hover .exh-title{letter-spacing:0.01em}
+.exh-row:hover{background:rgba(20,38,79,0.04)}
+.exh-left{display:flex;flex-direction:column;gap:8px}
+.exh-city{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#4f6190}
+.exh-venue{font-family:'Inter',sans-serif;font-size:10px;color:#6f7fa8;line-height:1.4}
+.exh-tag-pill{display:inline-block;font-family:'Inter',sans-serif;font-size:8px;letter-spacing:0.14em;text-transform:uppercase;padding:4px 10px;border:1px solid #dde3ee;color:#6f7fa8;margin-top:8px;width:fit-content}
+.exh-must{display:inline-block;font-family:'Inter',sans-serif;font-size:8px;letter-spacing:0.14em;text-transform:uppercase;padding:4px 10px;background:#14264f;color:rgba(255,255,255,0.7);margin-top:8px;width:fit-content}
+.exh-mid{padding:0 16px}
+.exh-title{font-size:clamp(22px,3vw,38px);font-style:italic;font-weight:400;color:#14264f;line-height:1.1;letter-spacing:-0.01em;transition:letter-spacing 0.4s;margin-bottom:12px}
+.exh-desc{font-family:'Inter',sans-serif;font-size:11px;color:#4f6190;line-height:1.7;max-width:480px}
+.exh-right{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.exh-dates{font-family:'Inter',sans-serif;font-size:10px;color:#6f7fa8;letter-spacing:0.05em}
+.exh-arrow{font-size:16px;color:#6f7fa8;transition:transform 0.3s}
+.exh-row:hover .exh-arrow{transform:translateX(4px)}
+@media(max-width:720px){
+  .exh-row{grid-template-columns:1fr;gap:16px}
+  .exh-right{text-align:left;align-items:flex-start;flex-direction:row;justify-content:space-between;align-items:center}
+  .exh-mid{padding:0}
+}
+
+/* ── FILTERS ── */
+.filters{display:flex;gap:0;flex-wrap:wrap;margin-bottom:52px;border:1px solid rgba(20,38,79,0.15)}
+.filter-btn{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;padding:12px 20px;cursor:pointer;color:#3b4d78;border-right:1px solid rgba(20,38,79,0.12);background:transparent;border-top:none;border-bottom:none;border-left:none;transition:all 0.2s}
+.filter-btn:last-child{border-right:none}
+.filter-btn.active,.filter-btn:hover{background:#14264f;color:#faf8f3}
+@media(max-width:600px){.filter-btn{padding:10px 14px;font-size:8px}}
+
+/* ── RESULTS COUNT ── */
+.results-count{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#6f7fa8;margin-bottom:32px}
+
+/* ── OPPORTUNITIES — EDITORIAL LIST ── */
+.opp-list{display:flex;flex-direction:column;gap:0}
+.opp-row{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;align-items:center;padding:28px 0;border-bottom:1px solid rgba(20,38,79,0.12);cursor:pointer;transition:background 0.2s;gap:24px}
+.opp-row:first-child{border-top:1px solid rgba(20,38,79,0.12)}
+.opp-row:hover{background:rgba(20,38,79,0.04)}
+.opp-title{font-size:20px;font-style:italic;color:#14264f;line-height:1.2}
+.opp-title-sub{font-family:'Inter',sans-serif;font-size:10px;color:#4f6190;margin-top:4px}
+.opp-type{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.14em;text-transform:uppercase;color:#4f6190}
+.opp-award{font-family:'Inter',sans-serif;font-size:10px;color:#6f7fa8}
+.opp-dl{font-family:'Inter',sans-serif;font-size:10px;text-align:right}
+.opp-dl.rolling{color:#6f7fa8}
+.opp-dl.soon{color:#14264f;font-weight:500}
+.opp-dl.normal{color:#3b4d78}
+/* Mobile opp cards */
+.opp-card-mob{display:none;padding:24px 0;border-bottom:1px solid rgba(20,38,79,0.12);cursor:pointer}
+.opp-card-mob-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:8px}
+.opp-card-mob-title{font-size:20px;font-style:italic;color:#14264f;line-height:1.2}
+.opp-card-mob-dl{font-family:'Inter',sans-serif;font-size:10px;flex-shrink:0}
+.opp-card-mob-foot{display:flex;justify-content:space-between}
+.opp-card-mob-org{font-family:'Inter',sans-serif;font-size:10px;color:#4f6190}
+.opp-card-mob-type{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:#6f7fa8}
+@media(max-width:720px){
+  .opp-row{display:none}
+  .opp-card-mob{display:block}
+}
+
+/* ── MODAL ── */
+.overlay{display:none;position:fixed;inset:0;background:rgba(20,38,79,0.5);z-index:200;backdrop-filter:blur(4px)}
+.overlay.open{display:flex;align-items:flex-end;justify-content:center}
+@media(min-width:720px){.overlay.open{align-items:center}}
+.modal{background:#ede5d8;width:100%;max-width:680px;max-height:90vh;overflow-y:auto;position:relative}
+.modal-head{background:#14264f;padding:48px 40px 36px;position:relative}
+.modal-close{position:absolute;top:20px;right:24px;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.4);cursor:pointer;background:none;border:none}
+.modal-close:hover{color:rgba(255,255,255,0.8)}
+.modal-eyebrow{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:16px}
+.modal-title{font-size:clamp(28px,5vw,44px);font-style:italic;color:#faf8f3;line-height:1.1;letter-spacing:-0.01em}
+.modal-body{padding:40px}
+.modal-meta{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:32px;padding-bottom:32px;border-bottom:1px solid rgba(20,38,79,0.12)}
+.modal-meta-item label{font-family:'Inter',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#6f7fa8;display:block;margin-bottom:4px}
+.modal-meta-item span{font-family:'Inter',sans-serif;font-size:12px;color:#3b4d78}
+.modal-desc{font-family:'Inter',sans-serif;font-size:12px;line-height:1.8;color:#3b4d78;margin-bottom:36px}
+.modal-btn{display:inline-block;font-family:'Inter',sans-serif;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;padding:14px 32px;background:#14264f;color:#faf8f3;cursor:pointer;border:none;transition:background 0.2s}
+.modal-btn:hover{background:#1f3a7a}
+@media(max-width:600px){.modal-body{padding:28px 24px}.modal-head{padding:40px 24px 28px}}
+
+/* ── FEATURE STRIP — homepage ── */
+.feature-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(20,38,79,0.1)}
+.feature-item{background:#ede5d8;padding:40px 32px;cursor:pointer;transition:background 0.2s}
+.feature-item:hover{background:#dde3ee}
+.feature-item-label{font-family:'Inter',sans-serif;font-size:8px;letter-spacing:0.2em;text-transform:uppercase;color:#6f7fa8;margin-bottom:16px}
+.feature-item-title{font-size:22px;font-style:italic;color:#14264f;line-height:1.2;margin-bottom:8px}
+.feature-item-meta{font-family:'Inter',sans-serif;font-size:10px;color:#4f6190}
+@media(max-width:720px){.feature-strip{grid-template-columns:1fr}.feature-item{padding:28px 24px}}
+
+/* ── NEWSLETTER ── */
+.nl-section{background:#14264f;padding:100px 40px;text-align:center}
+.nl-quote{font-size:clamp(22px,3vw,32px);font-style:italic;color:rgba(255,255,255,0.7);margin-bottom:48px;max-width:560px;margin-left:auto;margin-right:auto;line-height:1.4}
+.nl-form{display:flex;gap:0;max-width:440px;margin:0 auto 20px}
+.nl-input{flex:1;padding:14px 20px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.15);border-right:none;color:#faf8f3;font-family:'Inter',sans-serif;font-size:11px;outline:none}
+.nl-input::placeholder{color:rgba(255,255,255,0.3)}
+.nl-input:focus{border-color:rgba(255,255,255,0.3)}
+.nl-submit{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.18em;text-transform:uppercase;padding:14px 24px;background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);color:rgba(255,255,255,0.7);cursor:pointer;white-space:nowrap;transition:all 0.2s}
+.nl-submit:hover{background:rgba(255,255,255,0.18);color:#faf8f3}
+.nl-note{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.2)}
+@media(max-width:600px){.nl-section{padding:72px 24px}.nl-form{flex-direction:column}.nl-input{border-right:1px solid rgba(255,255,255,0.15);border-bottom:none}.nl-submit{padding:12px}}
+
+/* ── ABOUT ── */
+.about-grid{display:grid;grid-template-columns:1fr 2fr;gap:80px;align-items:start}
+.about-label{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#6f7fa8;margin-bottom:16px}
+.about-tagline{font-size:clamp(28px,4vw,48px);font-style:italic;color:#14264f;line-height:1.1;letter-spacing:-0.01em}
+.about-rule{width:32px;height:1px;background:rgba(20,38,79,0.2);margin:36px 0}
+.about-stats{display:flex;flex-direction:column;gap:24px}
+.about-stat{display:flex;justify-content:space-between;align-items:baseline;padding-bottom:16px;border-bottom:1px solid rgba(20,38,79,0.12)}
+.about-stat-n{font-size:36px;font-style:italic;color:#14264f}
+.about-stat-l{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:#4f6190}
+.about-body{font-family:'Inter',sans-serif;font-size:12px;line-height:1.9;color:#3b4d78}
+.about-body p{margin-bottom:20px}
+.about-body p:last-child{margin-bottom:0}
+@media(max-width:720px){.about-grid{grid-template-columns:1fr;gap:40px}}
+
+/* ── LEGAL ── */
+.legal-content{font-family:'Inter',sans-serif;font-size:12px;line-height:1.9;color:#3b4d78;max-width:680px}
+.legal-content h3{font-family:'EB Garamond',serif;font-size:20px;font-style:italic;color:#14264f;margin:36px 0 12px}
+.legal-content h3:first-child{margin-top:0}
+
+/* ── FOOTER ── */
+footer{background:#2a0a0a;padding:60px 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.footer-logo{font-size:20px;font-style:italic;color:rgba(255,255,255,0.6)}
+.footer-links{display:flex;gap:28px;flex-wrap:wrap}
+.footer-link{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.25);cursor:pointer;transition:color 0.2s}
+.footer-link:hover{color:rgba(255,255,255,0.6)}
+.footer-copy{font-family:'Inter',sans-serif;font-size:9px;color:rgba(255,255,255,0.15);letter-spacing:0.1em}
+@media(max-width:600px){footer{padding:40px 24px;flex-direction:column;align-items:flex-start}}
+
+/* ── KNOW YOUR RIGHTS ── */
+.kyr-wrap{max-width:720px}
+.kyr-kicker{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#6f7fa8;margin-bottom:20px}
+.kyr-title{font-size:clamp(34px,6vw,64px);font-style:italic;font-weight:400;color:#14264f;line-height:1.05;letter-spacing:-0.01em;margin-bottom:16px}
+.kyr-sub{font-size:clamp(18px,2.4vw,24px);font-style:italic;color:#3b4d78;line-height:1.35;margin-bottom:28px}
+.kyr-meta{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:#4f6190;padding-bottom:28px;border-bottom:1px solid rgba(20,38,79,0.12);margin-bottom:40px}
+.kyr-body{font-family:'Inter',sans-serif;font-size:13px;line-height:1.95;color:#3b4d78}
+.kyr-body p{margin-bottom:20px}
+.kyr-clause{margin:44px 0 0;padding-top:28px;border-top:1px solid rgba(20,38,79,0.12)}
+.kyr-num{font-size:34px;font-style:italic;color:#14264f;line-height:1;margin-bottom:8px}
+.kyr-clause h3{font-family:'EB Garamond',serif;font-size:24px;font-style:italic;font-weight:400;color:#14264f;margin-bottom:14px}
+.kyr-check{margin:6px 0 20px;padding-left:0;list-style:none}
+.kyr-check li{position:relative;padding-left:18px;margin-bottom:8px}
+.kyr-check li::before{content:'';position:absolute;left:0;top:11px;width:8px;height:1px;background:#14264f}
+.kyr-box{background:#14264f;color:rgba(250,248,243,0.85);padding:36px 32px;margin:52px 0 0}
+.kyr-box h3{font-family:'EB Garamond',serif;font-size:22px;font-style:italic;font-weight:400;color:#faf8f3;margin-bottom:16px}
+.kyr-box ul{list-style:none;padding:0}
+.kyr-box li{padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.12);font-family:'Inter',sans-serif;font-size:12px;line-height:1.7}
+.kyr-box li:last-child{border-bottom:none}
+.kyr-disclaimer{margin-top:44px;padding:20px 24px;border-left:2px solid #14264f;background:rgba(20,38,79,0.04);font-family:'Inter',sans-serif;font-size:11px;line-height:1.8;color:#3b4d78}
+.kyr-next{margin-top:64px}
+.kyr-next-item{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid rgba(20,38,79,0.12);font-size:20px;font-style:italic;color:#14264f}
+.kyr-next-item span{font-family:'Inter',sans-serif;font-style:normal;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:#6f7fa8;align-self:center}
+@media(max-width:600px){.kyr-box{padding:28px 22px}.kyr-body{font-size:13px}}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+/* ══════════ SIGNATURE LOOK v7.1 — "plates & parallels" ══════════ */
+:root{--ox:#14264f;--oxd:#0d1a3a;--ochre:#f2b705;--ochre2:#f7cf4a;--ochred:#2f5bd0;--cream:#f4ebdd}
+body::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:9999;opacity:.06;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* nav */
+nav{background:rgba(13,26,58,.97);border-bottom:1px solid rgba(242,183,5,.4)}
+.nav-logo{color:var(--cream);font-size:25px;white-space:nowrap;font-weight:500;display:flex;align-items:center;gap:12px}
+.nav-logo::before{content:'';width:9px;height:9px;border-radius:50%;background:var(--ochre);box-shadow:0 0 0 3px var(--oxd),0 0 0 4px var(--ochre)}
+.nav-link{color:rgba(244,235,221,.55);padding-bottom:4px;border-bottom:1px solid transparent}
+.nav-link:hover,.nav-link.active{color:var(--cream)}
+.nav-link.active{border-bottom-color:var(--ochre)}
+
+@media(max-width:600px){.nav-logo{font-size:19px;gap:8px}.nav-logo::before{width:7px;height:7px}}
+/* hero */
+.hero{background:radial-gradient(ellipse at 50% 42%,#1f3a7a 0%,#14264f 46%,#0d1a3a 100%);color:var(--cream)}
+.hero-pattern{display:none}
+.hero-globe{position:absolute;left:50%;top:50%;width:min(120vw,860px);height:auto;transform:translate(-50%,-50%);pointer-events:none}
+.hero-pins{position:absolute;left:50%;top:50%;width:min(120vw,860px);height:auto;transform:translate(-50%,-50%);pointer-events:none}
+.hero>*:not(.hero-globe):not(.hero-pins):not(.hero-pattern){position:relative;z-index:1}
+.hero-eyebrow{color:var(--ochre2)}
+.hero-title{color:var(--cream);font-weight:500;text-shadow:0 2px 40px rgba(13,26,58,.6)}
+.hero-title .hl{color:var(--ochre2)}
+.hero-rule{background:var(--ochre);width:64px;height:2px}
+.hero-sub{color:rgba(244,235,221,.7)}
+.hero-btn{font-weight:500}
+.hero-btn.primary{background:var(--ochre);border:1px solid var(--ochre);color:#14264f}
+.hero-btn.primary:hover{background:var(--ochre2);border-color:var(--ochre2)}
+.hero-btn.secondary{border:1px solid rgba(244,235,221,.45);color:var(--cream)}
+.hero-btn.secondary:hover{border-color:var(--cream);color:var(--cream);background:rgba(244,235,221,.07)}
+.hero-stats{border-top:1px solid rgba(242,183,5,.45)}
+.hero-stat{border-right-color:rgba(244,235,221,.16)}
+.hero-stat-n{color:var(--cream)}
+.hero-stat-l{color:rgba(244,235,221,.55)}
+
+#p-home .s-label::before{white-space:nowrap}
+@media(max-width:600px){.s-label{gap:12px;letter-spacing:.18em}.hero-stats{row-gap:36px!important}}
+/* ticker */
+.ticker{background:var(--ochre);color:#14264f;overflow:hidden;white-space:nowrap;border-bottom:1px solid var(--oxd)}
+.tick-track{display:inline-flex;animation:tick 70s linear infinite;padding:13px 0;will-change:transform}
+.tick-track span{font-family:'Inter',sans-serif;font-size:10px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:0 26px;display:inline-flex;align-items:center;gap:52px}
+.tick-track span::after{content:'\25C6';font-size:7px}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.tick-track{animation:none}}
+
+/* plates (section labels) */
+#p-home{counter-reset:plate}
+.s-label{color:var(--ox);font-size:10px;letter-spacing:.24em}
+.s-label::after{background:rgba(242,183,5,.55)}
+#p-home .s-label::before{counter-increment:plate;content:'Plate ' counter(plate,decimal-leading-zero);font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;letter-spacing:0;text-transform:none;color:var(--ochred);margin-right:6px}
+.section.oxblood .s-label{color:var(--ochre2)}
+.section.oxblood .s-label::before{color:var(--ochre2)!important}
+
+/* exhibitions: numbered plates */
+.exh-list{counter-reset:ex}
+.exh-row{counter-increment:ex;padding-left:16px;padding-right:16px;transition:background .25s,box-shadow .25s}
+.exh-row:hover{background:rgba(242,183,5,.09);box-shadow:inset 3px 0 0 var(--ochre)}
+.exh-city{color:var(--ox);font-weight:500}
+.exh-city::before{content:counter(ex,decimal-leading-zero);display:block;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:30px;letter-spacing:0;color:var(--ochred);line-height:1;margin-bottom:8px;font-weight:500}
+.exh-must{background:var(--ochre);color:#14264f;font-weight:500}
+.exh-title{font-weight:500}
+.exh-arrow{color:var(--ochred)}
+
+/* opportunities */
+.opp-row{padding-left:16px;padding-right:16px;transition:background .25s,box-shadow .25s}
+.opp-row:hover{background:rgba(242,183,5,.09);box-shadow:inset 3px 0 0 var(--ochre)}
+.opp-title{font-size:22px;font-weight:500}
+.opp-type{display:inline-block;width:fit-content;border:1px solid var(--ochre);color:var(--ox);padding:5px 11px;font-weight:500}
+.opp-dl.soon{color:var(--ox);font-weight:500}
+.opp-dl.soon::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--ochre);margin-right:8px;vertical-align:middle}
+.filter-btn.active,.filter-btn:hover{background:var(--ox);color:var(--cream);box-shadow:inset 0 -2px 0 var(--ochre)}
+
+/* page banners */
+.page-banner{background:linear-gradient(135deg,#14264f,#0d1a3a);color:var(--cream);padding:76px 0 60px;position:relative;overflow:hidden;border-bottom:3px solid var(--ochre)}
+.page-banner::before{content:'';position:absolute;inset:0;background:repeating-radial-gradient(circle at 100% 0,transparent 0 34px,rgba(242,183,5,.22) 34px 35px);pointer-events:none}
+.page-banner .inner{position:relative;z-index:1}
+.pb-kicker{font-family:'Inter',sans-serif;font-size:10px;letter-spacing:.26em;text-transform:uppercase;color:var(--ochre2);margin-bottom:18px}
+.pb-title{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(46px,9vw,104px);line-height:.95;letter-spacing:-.02em}
+.pb-sub{font-family:'Inter',sans-serif;font-size:12px;line-height:1.75;color:rgba(244,235,221,.7);margin-top:22px;max-width:520px}
+@media(max-width:600px){.page-banner{padding:56px 0 44px}}
+
+/* know-your-rights teaser (home) */
+.kt-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:64px;align-items:center;cursor:pointer}
+.kt-kicker{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--ochre2);margin-bottom:20px}
+.kt-title{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(38px,6vw,68px);line-height:1;color:var(--cream);letter-spacing:-.01em;margin-bottom:22px}
+.kt-desc{font-family:'Inter',sans-serif;font-size:12px;line-height:1.85;color:rgba(244,235,221,.72);max-width:460px;margin-bottom:30px}
+.kt-cta{display:inline-block;font-family:'Inter',sans-serif;font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;background:var(--ochre);color:#14264f;padding:14px 28px;transition:background .2s}
+.kt-grid:hover .kt-cta{background:var(--ochre2)}
+.kt-list{list-style:none;padding:0;counter-reset:kt}
+.kt-list li{counter-increment:kt;display:flex;align-items:baseline;gap:18px;padding:16px 0;border-bottom:1px solid rgba(244,235,221,.16);font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:22px;color:var(--cream)}
+.kt-list li::before{content:counter(kt);font-size:30px;color:var(--ochre2);min-width:24px}
+@media(max-width:800px){.kt-grid{grid-template-columns:1fr;gap:36px}}
+
+/* newsletter */
+.nl-section{background:linear-gradient(160deg,#14264f,#0d1a3a);border-top:3px solid var(--ochre)}
+.nl-kicker{font-family:'Inter',sans-serif;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--ochre2);margin-bottom:22px}
+.nl-quote{color:var(--cream)}
+.nl-input{border-color:rgba(244,235,221,.3);color:var(--cream)}
+.nl-submit{background:var(--ochre);border:1px solid var(--ochre);color:#14264f;font-weight:500}
+.nl-submit:hover{background:var(--ochre2);color:#14264f}
+.nl-note{color:rgba(244,235,221,.4)}
+
+/* about, modal, footer */
+.about-tagline{font-weight:500}
+.about-stat-n{color:var(--ochred)}
+.about-rule{background:var(--ochre);height:2px;width:48px}
+.modal-head{border-bottom:3px solid var(--ochre)}
+.modal-btn{background:var(--ox)}
+footer{background:var(--oxd);border-top:3px solid var(--ochre)}
+.footer-logo{font-size:30px;color:var(--cream);font-weight:500}
+.footer-link{color:rgba(244,235,221,.5)}
+.footer-link:hover{color:var(--ochre2)}
+.footer-copy{color:rgba(244,235,221,.35)}
+
+/* guide */
+.kyr-title{font-weight:500}
+.kyr-num{color:var(--ochred);font-size:52px;font-weight:500}
+.kyr-kicker{color:var(--ochred)}
+.kyr-box{border-top:3px solid var(--ochre)}
+.kyr-check li::before{background:var(--ochre);height:2px}
+.kyr-disclaimer{border-left-color:var(--ochre)}
+.kyr-sources{margin-top:60px;padding-top:30px;border-top:1px solid rgba(20,38,79,.14)}
+.kyr-sources h3{font-family:'EB Garamond',serif;font-size:26px;font-style:italic;font-weight:400;color:#14264f;margin-bottom:6px}
+.kyr-src-note{font-size:11px;color:#3b4d78;line-height:1.8}
+.kyr-src-group{margin-top:28px}
+.kyr-src-group h4{font-family:'Inter',sans-serif;font-size:9px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--ochred);margin-bottom:6px}
+.kyr-src-list{list-style:none;padding:0}
+.kyr-src-list li{padding:12px 0;border-bottom:1px solid rgba(20,38,79,.1);font-size:12px;line-height:1.75;color:#3b4d78}
+.kyr-src-list a{color:var(--ox);text-decoration:none;border-bottom:1px solid rgba(242,183,5,.7);font-weight:500}
+.kyr-src-list a:hover{background:rgba(242,183,5,.15)}
+
+/* ══════════ ATLAS MAP ══════════ */
+.map-section{--mi:#14264f;--mb:#2f5bd0;--mc:#f4ebdd;--mp:#fbf6ea;background:#f1e7d4!important;border-top:3px solid #f2b705;color:var(--mi)}
+.map-section .sec-label,.map-section .plate,.map-section [class*=label]{color:var(--mb)!important}
+#p-home .map-section .s-label::before{color:#2f5bd0!important}.map-section .s-label::after{background:rgba(20,38,79,.3)!important}
+.map-head{margin:-20px 0 36px;max-width:640px}
+.map-title{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(38px,6vw,68px);line-height:1;color:var(--mi)!important;letter-spacing:-.01em;margin-bottom:16px}
+.map-sub{font-family:'Inter',sans-serif;font-size:12px;line-height:1.85;color:rgba(20,38,79,.75)}
+.map-ui{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:flex-start;justify-content:space-between;margin-bottom:20px}
+.map-regions{display:flex;border:1px solid var(--mi);background:var(--mp)}
+.map-regions button{white-space:nowrap;font-family:'Inter',sans-serif;font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:11px 16px;background:transparent;color:var(--mi);border:none;border-right:1px solid rgba(20,38,79,.25);cursor:pointer}
+.map-regions button:last-child{border-right:none}
+.map-regions button:hover{background:rgba(47,91,208,.1)}
+.map-regions button.on{background:var(--mb);color:#fff}
+.map-legend{display:flex;flex-wrap:wrap;gap:8px;max-width:640px}
+.mp-chip{display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:10px;color:var(--mi);background:var(--mp);border:1px solid rgba(20,38,79,.25);padding:7px 12px;cursor:pointer;transition:opacity .2s,background .2s}
+.mp-chip i{width:10px;height:10px;border-radius:50%;flex:none}
+.mp-chip b{font-weight:600}
+.mp-chip span{color:rgba(20,38,79,.6)}
+.mp-chip:hover{background:#fff}
+.mp-chip.off{opacity:.38}
+.map-grid{display:grid;grid-template-columns:1fr 330px;gap:0;border:1px solid var(--mi);background:var(--mp)}
+.map-box{position:relative;aspect-ratio:16/10;min-height:300px;overflow:hidden;cursor:grab;background:#dce9f2}
+.map-box:active{cursor:grabbing}
+#map-svg{position:absolute;inset:0;display:block;width:100%;height:100%;touch-action:pan-y;user-select:none}
+.map-zoom{position:absolute;right:12px;bottom:12px;display:flex;flex-direction:column;border:1px solid var(--mi);background:var(--mp)}
+.map-zoom button{width:34px;height:34px;font-size:18px;line-height:1;background:transparent;color:var(--mi);border:none;cursor:pointer}
+.map-zoom button+button{border-top:1px solid rgba(20,38,79,.25)}
+.map-zoom button:hover{background:#f2b705}
+.m-pin{cursor:pointer;outline:none}
+.m-pin:focus-visible .m-focus{stroke:var(--mi);stroke-width:2}
+.m-pin text{font-family:'Inter',sans-serif;font-weight:600;pointer-events:none}
+.map-panel{position:relative;border-left:1px solid var(--mi);min-height:300px;background:var(--mp)}
+.map-panel-in{position:absolute;inset:0;overflow-y:auto;padding:24px 22px}
+.mp-kicker{font-family:'Inter',sans-serif;font-size:9px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mb);margin-bottom:10px}
+.mp-h{font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:500;font-size:30px;line-height:1.05;color:var(--mi);margin-bottom:6px}
+.mp-p{font-family:'Inter',sans-serif;font-size:11px;line-height:1.8;color:rgba(20,38,79,.7);margin-bottom:18px}
+.mp-clear{font-family:'Inter',sans-serif;font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--mb);background:none;border:none;border-bottom:1px solid var(--mb);cursor:pointer;padding:0 0 2px;margin-bottom:12px}
+.mp-row{display:flex;gap:12px;padding:14px 0;border-top:1px solid rgba(20,38,79,.18);cursor:pointer}
+.mp-row:hover .mp-t b{color:var(--mb)}
+.mp-dot{width:9px;height:9px;border-radius:50%;margin-top:7px;flex:none}
+.mp-t b{display:block;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:20px;line-height:1.15;color:var(--mi);transition:color .2s}
+.mp-t span{display:block;font-family:'Inter',sans-serif;font-size:10px;line-height:1.6;color:rgba(20,38,79,.65);margin-top:4px}
+.mp-city{display:flex;justify-content:space-between;align-items:baseline;width:100%;text-align:left;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-weight:600;font-size:22px;color:var(--mi);background:none;border:none;border-top:1px solid rgba(20,38,79,.18);padding:11px 0;cursor:pointer}
+.mp-city em{font-family:'Inter',sans-serif;font-style:normal;font-size:10px;font-weight:600;color:var(--mb)}
+.mp-city:hover{color:var(--mb)}
+.map-foot{font-family:'Inter',sans-serif;font-size:10px;color:rgba(20,38,79,.6);margin-top:16px;letter-spacing:.04em}
+@media(max-width:860px){.map-grid{grid-template-columns:1fr}.map-panel{border-left:none;border-top:1px solid var(--mi)}.map-panel-in{position:static}.map-box{aspect-ratio:4/3.4}.map-regions{width:100%}.map-regions button{flex:1;padding:11px 6px;letter-spacing:.1em}}
+
+/* ── PAGE VISIBILITY ── */
+.page{display:none}
+
+.s-label::after{background:rgba(31,138,91,.45)}
+.tick,.ticker{background:#f2b705!important;color:#14264f!important}
+@media(max-width:1100px){nav .links,.nav-links{gap:18px!important}nav a{letter-spacing:.12em!important}}
+
+/* v7.4 cream + blue */
+nav,.hero,.page-banner,.section.oxblood:not(.map-section),.nl-section,footer,.modal-head,.kyr-box{--cream:#14264f;--oxd:#ebe0cc;--ochre2:#2f5bd0}
+.hero-title em,.hero-title span,.hero-title i{color:#2f5bd0!important}
+.hero-btn.secondary{border:1px solid #14264f!important;color:#14264f!important}
+footer,footer *{color:#14264f!important}
+footer a:hover{color:#2f5bd0!important}
+.section.oxblood:not(.map-section) .s-label::before,.section.oxblood:not(.map-section) [class*=num],.section.oxblood:not(.map-section) li::before{color:#2f5bd0!important}
+nav{background:rgba(244,235,221,.97)!important;border-bottom:1px solid rgba(47,91,208,.35)!important}
+.hero{background:radial-gradient(ellipse at 50% 42%,#fbf6ea 0%,#f4ebdd 55%,#ebe0cc 100%)!important}
+.hero-title{text-shadow:none!important}
+.page-banner{background:linear-gradient(135deg,#f4ebdd,#ebe0cc)!important;border-bottom:3px solid #f2b705!important}
+.section.oxblood:not(.map-section){background:#ebe0cc!important}
+.nl-section{background:linear-gradient(160deg,#f4ebdd,#ebe0cc)!important}
+footer{background:#ebe0cc!important}
+.modal-head{background:#f4ebdd!important;border-bottom:3px solid #f2b705}
+.kyr-box{background:#ebe0cc!important;color:#14264f!important}
+.nav-link,.hero-eyebrow,.hero-sub,.hero-stat-l,footer a,footer span,.nl-section *,.page-banner *,.section.oxblood:not(.map-section) *{color:inherit}
+.hero svg *,.hero [class*=globe] *{stroke:#2f5bd0!important;stroke-opacity:.35!important}
+.nl-input,.nl-section input{background:#fbf6ea!important;color:#14264f!important;border:1px solid rgba(20,38,79,.4)!important}
+</style>
+</head>
+<body>
+
+<nav id="main-nav">
+  <div class="nav-logo" id="btn-home-logo">Artatlas</div>
+  <div class="nav-links">
+    <span class="nav-link active" id="nl-home">Home</span>
+    <span class="nav-link" id="nl-exh">Exhibitions</span>
+    <span class="nav-link" id="nl-opp">Opportunities</span>
+    <span class="nav-link" id="nl-rights"><span class="nl-long">Know Your Rights</span><span class="nl-short">Rights</span></span>
+    <span class="nav-link" id="nl-about">About</span>
+  </div>
+</nav>
+
+<!-- HOME -->
+<div class="page" id="p-home">
+  <div class="hero">
+    <svg class="hero-globe" viewBox="0 0 600 600" aria-hidden="true">
+      <g fill="none" stroke="#f2b705" stroke-opacity=".42" stroke-width="1">
+        <circle cx="300" cy="300" r="290"/>
+        <circle cx="300" cy="300" r="270" stroke-opacity=".18"/>
+        <ellipse cx="300" cy="300" rx="240" ry="290"/>
+        <ellipse cx="300" cy="300" rx="170" ry="290"/>
+        <ellipse cx="300" cy="300" rx="90" ry="290"/>
+        <line x1="300" y1="10" x2="300" y2="590"/>
+        <ellipse cx="300" cy="100" rx="210" ry="25"/>
+        <ellipse cx="300" cy="200" rx="272" ry="33"/>
+        <ellipse cx="300" cy="300" rx="290" ry="35"/>
+        <ellipse cx="300" cy="400" rx="272" ry="33"/>
+        <ellipse cx="300" cy="500" rx="210" ry="25"/>
+      </g>
+    </svg>
+    <div class="hero-eyebrow">Curated for artists and art lovers</div>
+    <div class="hero-title">Art<span class="hl">atlas</span></div>
+    <div class="hero-rule"></div>
+    <div class="hero-sub">Every opportunity &nbsp;&middot;&nbsp; Every exhibition</div>
+    <div class="hero-ctas">
+      <button class="hero-btn primary" id="btn-exh">Explore Exhibitions</button>
+      <button class="hero-btn secondary" id="btn-opp">Find Opportunities</button>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><div class="hero-stat-n" id="st-exh">26</div><div class="hero-stat-l">Exhibitions</div></div>
+      <div class="hero-stat"><div class="hero-stat-n" id="st-opp">48</div><div class="hero-stat-l">Opportunities</div></div>
+      <div class="hero-stat"><div class="hero-stat-n" id="st-cty">20+</div><div class="hero-stat-l">Countries</div></div>
+      <div class="hero-stat"><div class="hero-stat-n" style="font-style:italic">Weekly</div><div class="hero-stat-l">Updated</div></div>
+    </div>
+  </div>
+  <div class="ticker" aria-hidden="true"><div class="tick-track" id="tick-track"></div></div>
+  <div class="section cream">
+    <div class="inner">
+      <div class="s-label">Editor's selection</div>
+      <div class="exh-list" id="home-must"></div>
+    </div>
+  </div>
+  <div class="section oxblood map-section" id="map-sec">
+    <div class="inner">
+      <div class="s-label">The atlas</div>
+      <div class="map-head">
+        <div class="map-title">Where the shows are</div>
+        <div class="map-sub">Every exhibition on Artatlas, placed on the map and coloured like a pigment by medium. Tap a pin for what is on there, tap a colour to filter, drag to move the map.</div>
+      </div>
+      <div class="map-wrap" id="map-wrap">
+        <div class="map-ui">
+          <div class="map-regions">
+            <button type="button" data-region="world" class="on">World</button>
+            <button type="button" data-region="europe">Europe</button>
+            <button type="button" data-region="americas">Americas</button>
+            <button type="button" data-region="asiapac">Asia-Pacific</button>
+          </div>
+          <div class="map-legend" id="map-legend"></div>
+        </div>
+        <div class="map-grid">
+          <div class="map-box">
+            <svg id="map-svg" role="img" aria-label="Map of exhibitions around the world"></svg>
+            <div class="map-zoom"><button type="button" data-zoom="in" aria-label="Zoom in">+</button><button type="button" data-zoom="out" aria-label="Zoom out">&minus;</button></div>
+          </div>
+          <aside class="map-panel" id="map-panel" aria-live="polite"></aside>
+        </div>
+        <div class="map-foot" id="map-foot"></div>
+      </div>
+    </div>
+  </div>
+  <div class="section white">
+    <div class="inner">
+      <div class="s-label">Opportunities closing soon</div>
+      <div class="opp-list" id="home-opp-list"></div>
+      <div id="home-opp-mob"></div>
+      <div style="margin-top:48px;padding-top:36px;border-top:1px solid rgba(20,38,79,0.12);text-align:center">
+        <span id="btn-all-opp" style="font-family:Inter,sans-serif;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#4f6190;cursor:pointer;border-bottom:1px solid #e6e9f0;padding-bottom:2px">View all opportunities</span>
+      </div>
+    </div>
+  </div>
+  <div class="section oxblood">
+    <div class="inner">
+      <div class="s-label">Know Your Rights</div>
+      <div class="kt-grid" data-go="rights">
+        <div>
+          <div class="kt-kicker">Guide no. 1 &middot; 6 min read</div>
+          <div class="kt-title">Before you sign with a gallery</div>
+          <div class="kt-desc">Plain-language guides to the legal side of an art career, with sources. First up: the five clauses in a consignment agreement that decide who owns your work, when you get paid and how you can leave.</div>
+          <span class="kt-cta">Read the guide &rarr;</span>
+        </div>
+        <ul class="kt-list">
+          <li>Ownership and the list of works</li>
+          <li>Commission and costs</li>
+          <li>Payment and reporting</li>
+          <li>Exclusivity and territory</li>
+          <li>Term, termination and return</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="nl-section" id="nl-box">
+    <div class="nl-kicker">The Artatlas letter</div>
+    <div class="nl-quote">The deadlines and exhibitions worth your time, in one email.</div>
+    <div class="nl-form">
+      <input class="nl-input" type="email" id="nl-email" placeholder="Your email address">
+      <button class="nl-submit" id="nl-submit-btn">Subscribe</button>
+    </div>
+    <div class="nl-note">No spam &middot; Unsubscribe anytime</div>
+  </div>
+</div>
+
+<!-- EXHIBITIONS -->
+<div class="page" id="p-exh" style="padding-top:60px">
+  <div class="page-banner"><div class="inner"><div class="pb-kicker">Reviewed December 2026</div><div class="pb-title">Exhibitions</div><div class="pb-sub">Shows worth the journey, in Paris and beyond, with dates checked against the museums.</div></div></div>
+  <div class="section cream">
+    <div class="inner">
+      <div class="filters" id="exh-filters"></div>
+      <div class="results-count" id="exh-count"></div>
+      <div class="exh-list" id="exh-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- OPPORTUNITIES -->
+<div class="page" id="p-opp" style="padding-top:60px">
+  <div class="page-banner"><div class="inner"><div class="pb-kicker">Residencies, grants, prizes, open calls</div><div class="pb-title">Opportunities</div><div class="pb-sub">Real deadlines first. Open the entry, then confirm the terms on the organiser's own page before you apply.</div></div></div>
+  <div class="section cream">
+    <div class="inner">
+      <div class="filters" id="opp-filters"></div>
+      <div class="results-count" id="opp-count"></div>
+      <div class="opp-list" id="opp-list"></div>
+      <div id="opp-mob-list"></div>
+    </div>
+  </div>
+</div>
+
+<!-- KNOW YOUR RIGHTS -->
+<div class="page" id="p-rights" style="padding-top:60px">
+  <div class="page-banner"><div class="inner"><div class="pb-kicker">Know Your Rights</div><div class="pb-title">Legal literacy for artists</div><div class="pb-sub">Plain-language guides to contracts, copyright and selling your work. Educational content, not legal advice.</div></div></div>
+  <div class="section cream">
+    <div class="inner">
+      <div class="kyr-wrap">
+        <div class="kyr-kicker">Guide no. 1 &middot; Gallery contracts</div>
+        <h1 class="kyr-title">Before you sign with a gallery</h1>
+        <div class="kyr-sub">Five clauses to check in a consignment agreement</div>
+        <div class="kyr-meta">Reviewed December 2026 &middot; 6 min read &middot; Educational, not legal advice</div>
+        <div class="kyr-body">
+          <p>A gallery offers to represent you. The paperwork arrives. Most artists sign quickly, relieved to be asked. This guide walks through the five clauses that decide who owns your work, when you get paid and how you can leave. It describes how consignment agreements commonly work. It is not advice on your contract.</p>
+
+          <div class="kyr-clause">
+            <div class="kyr-num">1</div>
+            <h3>Ownership and the list of works</h3>
+            <p>In a consignment arrangement the gallery sells on your behalf, and the work should stay yours until it is sold and paid for. The contract should say so in plain words.</p>
+            <ul class="kyr-check">
+              <li>Each work is listed by title, medium, size and agreed price.</li>
+              <li>You receive a signed delivery receipt or inventory for everything the gallery holds.</li>
+              <li>Insurance during storage, transport and exhibition is allocated to someone, in writing.</li>
+            </ul>
+            <p>Why it matters: if a gallery runs into financial trouble, a clear paper trail is what lets you show which works are yours and not part of its assets.</p>
+          </div>
+
+          <div class="kyr-clause">
+            <div class="kyr-num">2</div>
+            <h3>Commission and costs</h3>
+            <p>The commission is a percentage of the sale price. It is negotiated, not set by law, and varies widely by country, gallery and career stage, so compare it with what artists' organisations in your country report as typical. The percentage is only half the picture.</p>
+            <ul class="kyr-check">
+              <li>Does it apply before or after taxes?</li>
+              <li>Who pays for framing, shipping, insurance, fairs and catalogues, and are those costs taken from your share?</li>
+              <li>Do expenses above an agreed amount need your written approval?</li>
+            </ul>
+          </div>
+
+          <div class="kyr-clause">
+            <div class="kyr-num">3</div>
+            <h3>Payment and reporting</h3>
+            <p>The contract should state when you are paid: a fixed number of days after the gallery receives the buyer's money, not an open-ended &ldquo;after the sale&rdquo;.</p>
+            <ul class="kyr-check">
+              <li>A written sales report with each payment: date, price, discount granted.</li>
+              <li>Who may grant discounts, and whether they come out of your share or the gallery's.</li>
+              <li>What happens if the gallery pays late.</li>
+            </ul>
+          </div>
+
+          <div class="kyr-clause">
+            <div class="kyr-num">4</div>
+            <h3>Exclusivity and territory</h3>
+            <p>Exclusivity can cover a city, a country, a region or the whole world, for a set period, and sometimes only a medium or a series. Worldwide exclusivity with no end date is the one to look at first.</p>
+            <ul class="kyr-check">
+              <li>Do you keep the right to sell from your studio, take commissions and show in institutions?</li>
+              <li>Are non-commercial projects and other galleries in other territories carved out, in writing?</li>
+            </ul>
+          </div>
+
+          <div class="kyr-clause">
+            <div class="kyr-num">5</div>
+            <h3>Term, termination and return of works</h3>
+            <p>Look at how long the agreement lasts, how either side can end it, the notice period, and what happens to unsold works, works on reserve and sales in progress.</p>
+            <ul class="kyr-check">
+              <li>Works come back within a set time, at a named party's cost, in the condition delivered.</li>
+              <li>Responsibility for loss or damage is clear during transport and storage.</li>
+              <li>Reproduction rights are limited. In many legal systems, France's included, copyright stays with you unless you transfer it in a written contract, and owning the physical artwork does not give anyone your copyright. A licence to reproduce images should cover only the promotion of the works the gallery represents.</li>
+            </ul>
+            <p>Also check resale royalty (droit de suite). In the EU the right cannot be waived, even in advance, and the seller pays it, but member states keep some national options and the rules differ outside the EU. If it may apply to your work, the contract should not try to waive it and should say who handles collection.</p>
+          </div>
+
+          <div class="kyr-box">
+            <h3>Five questions to ask before you sign</h3>
+            <ul>
+              <li>Can I have a list of the works you hold, with prices, signed by both of us?</li>
+              <li>How many days after you are paid do I get paid?</li>
+              <li>Which costs come out of my share, and who approves them?</li>
+              <li>What exactly does exclusivity cover, and for how long?</li>
+              <li>How do we end the agreement, and how do my works come back?</li>
+            </ul>
+          </div>
+
+          <p style="margin-top:36px">For any significant contract, have a lawyer or an artists' organisation review it before you sign. Many national artist associations and arts councils publish model contracts and advise their members.</p>
+
+          <div class="kyr-disclaimer"><strong>Educational content, not legal advice.</strong> Laws and market practice differ between countries and change over time. Artatlas does not review contracts or give legal advice. For your own situation, consult a qualified lawyer.</div>
+        </div>
+
+        
+          <div class="kyr-sources">
+            <h3>Sources and further reading</h3>
+            <div class="kyr-src-note">Checked in December 2026. Laws change and differ by country: always read the current version on the official site.</div>
+
+            <div class="kyr-src-group">
+              <h4>Law and treaties</h4>
+              <ul class="kyr-src-list">
+                <li><a href="https://eur-lex.europa.eu/eli/dir/2001/84/oj/eng" target="_blank" rel="noopener">Directive 2001/84/EC on the resale right for the benefit of the author of an original work of art</a> (EUR-Lex). The EU framework: the right is inalienable, cannot be waived even in advance, and the seller pays.</li>
+                <li><a href="https://law.cornell.edu/treaties/berne" target="_blank" rel="noopener">Berne Convention, Paris Act 1971</a>, Article 14ter (&ldquo;droit de suite&rdquo;). The international basis for the resale right, which each country applies under its own law.</li>
+                <li><a href="https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006278969/2026-04-19" target="_blank" rel="noopener">French Intellectual Property Code, art. L131-3</a> (L&eacute;gifrance). A transfer of copyright requires a distinct mention of each right transferred and a defined scope. See also arts. L111-3 (copyright is independent of ownership of the physical object), L131-2 (written contract) and L122-8 (droit de suite) in <a href="https://www.legifrance.gouv.fr/codes/id/LEGITEXT000006069414" target="_blank" rel="noopener">the Code</a>.</li>
+                <li><a href="https://www.wipo.int/wipolex/en/legislation/details/5685" target="_blank" rel="noopener">D&eacute;cret no 2007-756 of 9 May 2007</a> (WIPO Lex). France's implementing rules for the resale right.</li>
+                <li><a href="https://www.legislation.gov.uk/uksi/2006/346" target="_blank" rel="noopener">Artist's Resale Right Regulations 2006</a> (legislation.gov.uk), with the <a href="https://legislation.gov.uk/uksi/2006/346/schedule/1" target="_blank" rel="noopener">royalty calculation in Schedule 1</a>. The UK rules.</li>
+              </ul>
+            </div>
+
+            <div class="kyr-src-group">
+              <h4>Practical guides and sample agreements</h4>
+              <ul class="kyr-src-list">
+                <li><a href="https://artquest.org.uk/artlaw-article/contracts-with-galleries/" target="_blank" rel="noopener">Contracts with galleries</a> (Artquest, UK).</li>
+                <li><a href="https://www.artslaw.com.au/product/artwork-consignment-for-sale-agreement/" target="_blank" rel="noopener">Consignment for Sale Agreement: Artist and Art Gallery</a> (Arts Law Centre of Australia). A sample agreement with explanatory notes.</li>
+                <li><a href="https://vlaa.org/wp-content/uploads/2019/12/A-G.19.pdf" target="_blank" rel="noopener">Guide to Artist-Gallery Consignment Contracts</a> (Volunteer Lawyers and Accountants for the Arts, St. Louis, US). Includes a short sample agreement.</li>
+              </ul>
+            </div>
+          </div>
+
+        <div class="kyr-next">
+          <div class="s-label">Coming next</div>
+          <div class="kyr-next-item">Copyright for visual artists <span>In preparation</span></div>
+          <div class="kyr-next-item">Residency agreements <span>In preparation</span></div>
+          <div class="kyr-next-item">Selling work across borders <span>In preparation</span></div>
+          <div class="kyr-next-item">Working with brands <span>In preparation</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="page" id="p-about" style="padding-top:60px">
+  <div class="section cream">
+    <div class="inner">
+      <div class="about-grid">
+        <div>
+          <div class="about-label">About</div>
+          <div class="about-tagline">Every opportunity. Every exhibition.</div>
+          <div class="about-rule"></div>
+          <div class="about-stats">
+            <div class="about-stat"><span class="about-stat-n" id="ab-exh">26</span><span class="about-stat-l">Exhibitions</span></div>
+            <div class="about-stat"><span class="about-stat-n" id="ab-opp">21</span><span class="about-stat-l">Opportunities</span></div>
+            <div class="about-stat"><span class="about-stat-n" id="ab-cty">20+</span><span class="about-stat-l">Countries</span></div>
+          </div>
+        </div>
+        <div class="about-body">
+          <p>"The best opportunities should reach every artist - not just those who already know where to look." - Artatlas</p>
+          <p>Artatlas curates the world's most significant art exhibitions alongside the best opportunities for artists - residencies, grants, open calls and fellowships - in one place, updated weekly.</p>
+          <p>Artatlas also publishes Know Your Rights: plain-language guides to the legal side of an art career, from gallery contracts to copyright. They are educational and are not legal advice.</p>
+          <p>The platform exists because the art world runs on information, and information is rarely distributed equally. A grant that could change a career goes unnoticed. An exhibition worth travelling for closes before anyone hears about it. Artatlas is an attempt to change that.</p>
+          <p>New exhibitions and opportunities are added every two weeks. The newsletter goes out every Monday.</p>
+          <p>To suggest an exhibition or opportunity, or to get in touch: <a href="mailto:hello@artatlas.world" style="color:#14264f">hello@artatlas.world</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LEGAL -->
+<div class="page" id="p-legal" style="padding-top:60px">
+  <div class="section cream">
+    <div class="inner">
+      <div class="s-label">Legal &amp; Privacy</div>
+      <div class="legal-content">
+        <h3>Publisher</h3><p>Artatlas is an independent editorial platform. Contact: hello@artatlas.world</p>
+        <h3>Data &amp; Privacy</h3><p>Artatlas collects email addresses solely for newsletter delivery via Beehiiv. Data is never sold or shared. Unsubscribe anytime.</p>
+        <h3>Content</h3><p>All listings are curated editorially. Verify all information with the source before applying.</p>
+        <h3>Copyright</h3><p>The Artatlas name and site design are the property of the publisher.</p>
+        <h3>Know Your Rights</h3><p>Guides in this section are general information for artists. They are not legal advice, do not create a lawyer-client relationship and may not reflect the law in your country. Consult a qualified lawyer about your own situation.</p>
+        <h3>Cookies</h3><p>This site does not use tracking cookies.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="overlay" style="display:none;position:fixed;inset:0;background:rgba(20,38,79,0.5);z-index:200;backdrop-filter:blur(4px);align-items:center;justify-content:center">
+  <div class="modal" id="modal">
+    <div class="modal-head">
+      <button class="modal-close" id="modal-close-btn">Close</button>
+      <div class="modal-eyebrow" id="modal-eyebrow"></div>
+      <div class="modal-title" id="modal-title"></div>
+    </div>
+    <div class="modal-body">
+      <div class="modal-meta" id="modal-meta"></div>
+      <div class="modal-desc" id="modal-desc"></div>
+      <button class="modal-btn" id="modal-action-btn">Visit</button>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Artatlas</div>
+  <div class="footer-links">
+    <span class="footer-link" id="ft-home">Home</span>
+    <span class="footer-link" id="ft-exh">Exhibitions</span>
+    <span class="footer-link" id="ft-opp">Opportunities</span>
+    <span class="footer-link" id="ft-rights">Know Your Rights</span>
+    <span class="footer-link" id="ft-about">About</span>
+    <span class="footer-link" id="ft-legal">Legal</span>
+  </div>
+  <div class="footer-copy">&copy; 2026 Artatlas &middot; artatlas.world &middot; <a href='https://artatlas.beehiiv.com/subscribe' style='color:rgba(255,255,255,0.25);text-decoration:none'>Newsletter</a></div>
+</footer>
+
+<script>
+window.EXH=[
+  {id:1,title:"Matisse. 1941-1954",venue:"Grand Palais x Centre Pompidou",city:"Paris",country:"France",dates:"24 Mar - 26 Jul 2026",tag:"Painting",must:true,end:"2026-07-26",verified:"Jul 2026",desc:"Over 230 works from Matisse's final period including the monumental cut-outs and the Jazz book. A landmark retrospective at the newly reopened Grand Palais. Closing very soon.",url:"https://www.grandpalais.fr"},
+  {id:2,title:"Venice Biennale - In Minor Keys",venue:"Giardini and Arsenale",city:"Venice",country:"Italy",dates:"10 May - 22 Nov 2026",tag:"Contemporary Art",must:true,end:"2026-11-22",verified:"Jul 2026",desc:"Curated by the late Koyo Kouoh, the first African woman in the role. 90 countries, 110 artists. The most important contemporary art event of 2026.",url:"https://www.labiennale.org"},
+  {id:3,title:"Frida Kahlo - The Making of an Icon",venue:"Tate Modern",city:"London",country:"UK",dates:"25 Jun 2026 - 3 Jan 2027",tag:"Painting",must:true,home:true,end:"2027-01-03",verified:"Dec 2026",desc:"The most comprehensive Frida Kahlo retrospective ever staged in Europe. Over 130 works tracing her life, politics and enduring visual power.",url:"https://www.tate.org.uk"},
+  {id:4,title:"Rothko in Florence",venue:"Palazzo Strozzi",city:"Florence",country:"Italy",dates:"14 Mar - 23 Aug 2026",tag:"Abstract Exp.",must:true,end:"2026-08-23",verified:"Jul 2026",desc:"70+ works in dialogue with Fra Angelico's frescoes at Museo di San Marco. Two artists, 500 years apart, in the same room. A once-in-a-generation exhibition.",url:"https://www.palazzostrozzi.org"},
+  {id:5,title:"Marina Abramovic - Transforming Energy",venue:"Gallerie dell'Accademia",city:"Venice",country:"Italy",dates:"6 May - 19 Oct 2026",tag:"Performance Art",must:true,end:"2026-10-19",verified:"Jul 2026",desc:"First living female artist to have a major solo show at the Gallerie dell'Accademia. New works alongside Renaissance masterpieces, coinciding with her 80th birthday.",url:"https://www.gallerieaccademia.it"},
+  {id:6,title:"Tracey Emin - 40 Years",venue:"Tate Modern",city:"London",country:"UK",dates:"1 May - 31 Aug 2026",tag:"Contemporary Art",must:false,end:"2026-08-31",verified:"Jul 2026",desc:"The most comprehensive retrospective of Emin's career. 90+ works spanning 40 years including My Bed, neon works and new commissions.",url:"https://www.tate.org.uk"},
+  {id:7,title:"Alexander Calder - Centenary",venue:"Fondation Louis Vuitton",city:"Paris",country:"France",dates:"Until 16 Aug 2026",tag:"Sculpture",must:true,end:"2026-08-16",verified:"Jul 2026",desc:"Celebrating 100 years since Calder's arrival in France. The most comprehensive exhibition of his mobiles and kinetic works ever assembled in Europe.",url:"https://www.fondationlouisvuitton.fr"},
+  {id:8,title:"Lee Miller - War Photographer",venue:"Musée d'Art Moderne de Paris",city:"Paris",country:"France",dates:"10 Apr - 2 Aug 2026",tag:"Photography",must:true,end:"2026-08-02",verified:"Jul 2026",desc:"250 works retracing Lee Miller's career in fashion, surrealism and war photography. Co-produced with Tate Britain and the Art Institute of Chicago.",url:"https://www.mam.paris.fr"},
+  {id:9,title:"Ana Mendieta",venue:"Tate Modern",city:"London",country:"UK",dates:"15 Jul 2026 - 17 Jan 2027",tag:"Contemporary Art",must:true,end:"2027-01-17",verified:"Dec 2026",desc:"The first major UK retrospective of Ana Mendieta's groundbreaking earth-body works. A long-overdue celebration of one of the most radical artists of the 20th century.",url:"https://www.tate.org.uk"},
+  {id:10,title:"Anish Kapoor",venue:"Hayward Gallery",city:"London",country:"UK",dates:"16 Jun - 18 Oct 2026",tag:"Sculpture",must:false,end:"2026-10-18",verified:"Jul 2026",desc:"Major survey of Kapoor's monumental sculptures exploring void, mass and the uncanny.",url:"https://www.southbankcentre.co.uk"},
+  {id:11,title:"Lucian Freud - Drawing into Painting",venue:"Louisiana Museum of Modern Art",city:"Copenhagen",country:"Denmark",dates:"11 Jun - 27 Sep 2026",tag:"Drawing",must:false,end:"2026-09-27",verified:"Jul 2026",desc:"Freud's obsession with the human figure explored through drawings and paintings. Travelling from London's National Portrait Gallery.",url:"https://www.louisiana.dk"},
+  {id:12,title:"Bayeux Tapestry",venue:"British Museum",city:"London",country:"UK",dates:"10 Sep 2026 - 11 Jul 2027",tag:"Medieval Art",must:true,home:true,end:"2027-07-11",verified:"Dec 2026",desc:"The 70-metre Bayeux Tapestry leaves France for the first time in nearly 1000 years. The most significant loan in British Museum history. A separate timed ticket must be booked in advance.",url:"https://www.britishmuseum.org"},
+  {id:13,title:"Mary Cassatt - An American in Paris",venue:"Musée d'Orsay",city:"Paris",country:"France",dates:"6 Oct 2026 - 31 Jan 2027",tag:"Impressionism",must:false,end:"2027-01-31",verified:"Jul 2026",desc:"Marking 100 years since her death. 80 paintings, pastels and prints tracing the only American member of the French Impressionist circle.",url:"https://www.musee-orsay.fr"},
+  {id:14,title:"Beyond the Streets",venue:"Grande Halle de la Villette",city:"Paris",country:"France",dates:"27 May - 30 Aug 2026",tag:"Street Art",must:true,end:"2026-08-30",verified:"Jul 2026",desc:"120+ artists from 30 countries. 3,600m2 of murals, site-specific works and installations. The world's most important street art exhibition is in Paris right now.",url:"https://www.villette.com"},
+  {id:15,title:"Pierre Huyghe",venue:"Fondation Beyeler",city:"Basel",country:"Switzerland",dates:"24 May - 13 Sep 2026",tag:"Contemporary Art",must:false,end:"2026-09-13",verified:"Jul 2026",desc:"Major solo show by one of the most important conceptual artists of his generation. Immersive works exploring ecology, memory and non-human intelligence.",url:"https://www.fondationbeyeler.ch"},
+  {id:16,title:"Hilma af Klint - Paintings for the Temple",venue:"Grand Palais x Centre Pompidou",city:"Paris",country:"France",dates:"6 May - 30 Aug 2026",tag:"Abstract",must:true,end:"2026-08-30",verified:"Jul 2026",desc:"The first major Hilma af Klint retrospective in France. She created the first known abstract works long before Kandinsky - and kept them secret for decades. The monumental Temple Paintings shown in full.",url:"https://www.grandpalais.fr"},
+  {id:17,title:"Julio Le Parc - Kinetic Art",venue:"Tate Modern",city:"London",country:"UK",dates:"Until 3 May 2027",tag:"Contemporary Art",must:false,end:"2027-05-03",verified:"Dec 2026",desc:"Luminous kinetic art at Tate Modern where colour and movement reshape the way you look. A joyful and disorienting major survey.",url:"https://www.tate.org.uk"},
+  {id:18,title:"Marilyn Monroe - A Portrait",venue:"National Portrait Gallery",city:"London",country:"UK",dates:"Until end 2026",tag:"Photography",must:false,end:"2026-12-31",verified:"Jul 2026",desc:"Marking Monroe's centenary. Through photography, painting, film and personal belongings, explores how Marilyn shaped her own image and became an icon.",url:"https://www.npg.org.uk"},
+  {id:19,title:"James McNeill Whistler",venue:"Tate Britain",city:"London",country:"UK",dates:"Until 27 Sep 2026",tag:"Painting",must:false,end:"2026-09-27",verified:"Jul 2026",desc:"Whistler's atmospheric portraits and nocturnes at Tate Britain. Bringing together world-famous works alongside rarely seen pieces.",url:"https://www.tate.org.uk"},
+  {id:20,title:"Henry Moore - Monumental Nature",venue:"Kew Gardens",city:"London",country:"UK",dates:"9 May 2026 - 31 Jan 2027",tag:"Sculpture",must:false,end:"2027-01-31",verified:"Jul 2026",desc:"Moore's monumental sculptures in dialogue with trees, glasshouses and historic landscapes. Included with Kew Gardens entry.",url:"https://www.kew.org"},
+  {id:21,title:"Lee Krasner",venue:"Gagosian Paris",city:"Paris",country:"France",dates:"19 Oct - 18 Dec 2026",tag:"Abstract Exp.",must:false,end:"2026-12-18",verified:"Jul 2026",desc:"Major presentation of Lee Krasner's work. Long overshadowed by Pollock, Krasner is finally receiving the recognition she deserves.",url:"https://www.gagosian.com"},
+  {id:22,title:"Sterling Ruby",venue:"Gagosian Paris",city:"Paris",country:"France",dates:"12 Jun - 3 Oct 2026",tag:"Contemporary Art",must:false,end:"2026-10-03",verified:"Jul 2026",desc:"New works by Sterling Ruby exploring ritual, violence and American mythology. One of the most compelling painters working today.",url:"https://www.gagosian.com"},
+  {id:23,title:"Sophie Calle",venue:"Hamburger Bahnhof",city:"Berlin",country:"Germany",dates:"13 Nov 2026 - 2 May 2027",tag:"Contemporary Art",must:false,end:"2027-05-02",verified:"Dec 2026",desc:"Major solo show by Sophie Calle at Berlin's contemporary art museum, marking the institution's 30th anniversary.",url:"https://www.smb.museum"},
+  {id:24,title:"Ewa Juszkiewicz",venue:"Thyssen-Bornemisza Museum",city:"Madrid",country:"Spain",dates:"26 May - 6 Sep 2026",tag:"Painting",must:false,end:"2026-09-06",verified:"Jul 2026",desc:"First major museum retrospective of the Polish painter known for obscured female portraits. A dialogue between Old Masters and contemporary feminist painting.",url:"https://www.museothyssen.org"},
+  {id:25,title:"JR - Pont Neuf",venue:"Pont Neuf",city:"Paris",country:"France",dates:"Until Sep 2026",tag:"Street Art",must:false,end:"2026-09-30",verified:"Jul 2026",desc:"JR covers Paris's oldest bridge with a monumental installation combining limestone imagery, sound and augmented reality. Free and unmissable.",url:"https://jr-art.net"},
+  {id:26,title:"Schiaparelli - Fashion and Art",venue:"Victoria and Albert Museum",city:"London",country:"UK",dates:"Mar 2026 - Jan 2027",tag:"Design",must:false,end:"2027-01-31",verified:"Jul 2026",desc:"The first UK exhibition devoted to Maison Schiaparelli. 200+ objects spanning garments, jewellery, artworks by Picasso, Dali and Man Ray. The surreal meeting point of fashion and art.",url:"https://www.vam.ac.uk"},
+  {"id": 27, "title": "Bacon Facing Picasso", "venue": "Musée Picasso Paris", "city": "Paris", "country": "France", "dates": "12 Jan - 16 May 2027", "tag": "Painting", "must": true, "home": true, "start": "2027-01-12", "end": "2027-05-16", "verified": "Dec 2026", "desc": "Explores how Francis Bacon drew inspiration from Picasso, staged in the Paris museum devoted to Picasso's work.", "url": "https://www.museepicassoparis.fr"},
+  {"id": 28, "title": "Marcel Duchamp - Possible Portrait", "venue": "Grand Palais", "city": "Paris", "country": "France", "dates": "23 Mar - 1 Aug 2027", "tag": "Conceptual Art", "must": true, "home": true, "start": "2027-03-23", "end": "2027-08-01", "verified": "Dec 2026", "desc": "A Duchamp retrospective at the Grand Palais, co-produced with the Centre Pompidou.", "url": "https://www.grandpalais.fr"},
+  {"id": 29, "title": "Viktor & Rolf", "venue": "Musée des Arts décoratifs", "city": "Paris", "country": "France", "dates": "28 Jan - 4 Jul 2027", "tag": "Fashion", "must": true, "start": "2027-01-28", "end": "2027-07-04", "verified": "Dec 2026", "desc": "Thirty years of the designers' haute couture: sculptural gowns, exaggerated volumes, trompe-l'oeil and spectacular silhouettes.", "url": "https://madparis.fr"},
+  {"id": 30, "title": "William Klein - Rediscovering New York", "venue": "Jeu de Paume", "city": "Paris", "country": "France", "dates": "26 Jan - 30 May 2027", "tag": "Photography", "must": false, "start": "2027-01-26", "end": "2027-05-30", "verified": "Dec 2026", "desc": "William Klein's photographs of 1950s New York.", "url": "https://jeudepaume.org"},
+  {"id": 31, "title": "Marie Laurencin", "venue": "Musée du Luxembourg", "city": "Paris", "country": "France", "dates": "17 Feb - 4 Jul 2027", "tag": "Painting", "must": false, "start": "2027-02-17", "end": "2027-07-04", "verified": "Dec 2026", "desc": "About 150 works by the painter and poet.", "url": "https://museeduluxembourg.fr"},
+  {"id": 32, "title": "Vuillard - Intimate Theatres", "venue": "Musée d'Orsay", "city": "Paris", "country": "France", "dates": "23 Mar - 25 Jul 2027", "tag": "Painting", "must": false, "start": "2027-03-23", "end": "2027-07-25", "verified": "Dec 2026", "desc": "Édouard Vuillard's fascination with the stage.", "url": "https://www.musee-orsay.fr"},
+  {"id": 33, "title": "Infini", "venue": "Bourse de Commerce", "city": "Paris", "country": "France", "dates": "3 Mar - 29 Aug 2027", "tag": "Contemporary Art", "must": false, "start": "2027-03-03", "end": "2027-08-29", "verified": "Dec 2026", "desc": "Two generations of artists on the idea of infinity, including Lucio Fontana and Steve McQueen.", "url": "https://www.pinaultcollection.com/boursedecommerce"},
+  {"id": 34, "title": "Józef Czapski", "venue": "Musée d'Art Moderne de Paris", "city": "Paris", "country": "France", "dates": "26 Mar - 15 Aug 2027", "tag": "Painting", "must": false, "start": "2027-03-26", "end": "2027-08-15", "verified": "Dec 2026", "desc": "The first French monographic show of the Polish painter, with about 80 paintings.", "url": "https://www.mam.paris.fr"},
+  {"id": 35, "title": "Leonor Fini", "venue": "Musée d'Art Moderne de Paris", "city": "Paris", "country": "France", "dates": "26 Mar - 15 Aug 2027", "tag": "Surrealism", "must": false, "start": "2027-03-26", "end": "2027-08-15", "verified": "Dec 2026", "desc": "A retrospective of the Surrealist painter.", "url": "https://www.mam.paris.fr"},
+  {"id": 36, "title": "The Broad Museum Collection", "venue": "Fondation Louis Vuitton", "city": "Paris", "country": "France", "dates": "21 Apr - 30 Aug 2027", "tag": "Contemporary Art", "must": false, "start": "2027-04-21", "end": "2027-08-30", "verified": "Dec 2026", "desc": "164 works from the Los Angeles museum's collection.", "url": "https://www.fondationlouisvuitton.fr"},
+  {"id": 37, "title": "Gilles Caron - I Wanted to See", "venue": "Grand Palais", "city": "Paris", "country": "France", "dates": "16 Mar - 24 Jul 2027", "tag": "Photography", "must": false, "start": "2027-03-16", "end": "2027-07-24", "verified": "Dec 2026", "desc": "About 150 prints and archive items by the photojournalist.", "url": "https://www.grandpalais.fr"},
+  {"id": 38, "title": "Vallotton - The Human Comedy", "venue": "Musée Jacquemart-André", "city": "Paris", "country": "France", "dates": "26 Feb - 1 Aug 2027", "tag": "Painting", "must": false, "start": "2027-02-26", "end": "2027-08-01", "verified": "Dec 2026", "desc": "The critical, ironic works of the painter Félix Vallotton.", "url": "https://www.musee-jacquemart-andre.com"},
+  {"id": 39, "title": "Palais de Tokyo - Spring 2027", "venue": "Palais de Tokyo", "city": "Paris", "country": "France", "dates": "2 Apr - 27 Jun 2027", "tag": "Contemporary Art", "must": false, "start": "2027-04-02", "end": "2027-06-27", "verified": "Dec 2026", "desc": "Three exhibitions open together: Thu-Van Tran's immersive installations on colonial legacies and memory, Jimmy Robert's installations responding to Marianne Wex's photographs, and a group show of fifteen artists questioning the idea of the universal.", "url": "https://palaisdetokyo.com"},
+  {"id": 40, "title": "The Bemberg Collection", "venue": "Grand Palais", "city": "Paris", "country": "France", "dates": "12 May - 12 Sep 2027", "tag": "Painting", "must": false, "start": "2027-05-12", "end": "2027-09-12", "verified": "Dec 2026", "desc": "About 180 works from Veronese to Bonnard, shown in Paris for the first time.", "url": "https://www.grandpalais.fr"},
+  {"id": 41, "title": "Chiharu Shiota and Philippe Cognée", "venue": "Galerie Templon", "city": "Paris", "country": "France", "dates": "7 Jan - 27 Feb 2027", "tag": "Contemporary Art", "must": false, "start": "2027-01-07", "end": "2027-02-27", "verified": "Dec 2026", "desc": "Two shows at Galerie Templon: new beach paintings, and an installation inspired by Dazai.", "url": "https://www.templon.com"},
+  {"id": 42, "title": "Giacometti", "venue": "Kunsthaus Zürich", "city": "Zürich", "country": "Switzerland", "dates": "Collection presentation, ongoing", "tag": "Sculpture", "must": true, "verified": "Dec 2026", "desc": "Alberto Giacometti's work newly presented in the Chipperfield building. Thanks to long-term loans from the Alberto Giacometti Foundation, the Kunsthaus holds the most important museum collection of his work.", "url": "https://www.kunsthaus.ch"},
+  {"id": 43, "title": "Art3F Paris 2027", "venue": "Paris Expo Porte de Versailles", "city": "Paris", "country": "France", "dates": "22 - 24 Jan 2027", "tag": "Art Fair", "must": false, "start": "2027-01-22", "end": "2027-01-24", "verified": "Dec 2026", "desc": "A contemporary art fair for all art lovers.", "url": "https://www.art3f.com"},
+  {"id": 44, "title": "Art Basel 2027", "venue": "Messe Basel", "city": "Basel", "country": "Switzerland", "dates": "17 - 20 Jun 2027", "tag": "Art Fair", "must": false, "start": "2027-06-17", "end": "2027-06-20", "verified": "Dec 2026", "desc": "The leading international fair for 20th and 21st century art. Satellite fairs including Liste, Volta and Photo Basel run during art week.", "url": "https://www.artbasel.com/basel"},
+  {"id": 45, "title": "Mondrian Boogie Woogie", "venue": "The Museum of Modern Art", "city": "New York", "country": "USA", "dates": "21 Mar - 31 Jul 2027", "tag": "Painting", "must": true, "start": "2027-03-21", "end": "2027-07-31", "verified": "Dec 2026", "desc": "Follows Mondrian's arrival in New York and the new body of work he made there, alongside the migration of boogie woogie music from the southern United States to the city. It then travels to the Kunstmuseum Den Haag (10 Sep 2027 - 30 Jan 2028).", "url": "https://www.moma.org/calendar/exhibitions/5916"},
+  {"id": 46, "title": "Brancusi: The Artist and His Studio", "venue": "The Museum of Modern Art", "city": "New York", "country": "USA", "dates": "25 Oct 2026 - 27 Feb 2027", "tag": "Sculpture", "must": false, "start": "2026-10-25", "end": "2027-02-27", "verified": "Dec 2026", "desc": "MoMA's exhibition on Constantin Brancusi and his studio.", "url": "https://www.moma.org/calendar/exhibitions/"},
+  {"id": 47, "title": "Mariko Mori: All That Shines", "venue": "Mori Art Museum", "city": "Tokyo", "country": "Japan", "dates": "31 Oct 2026 - 28 Mar 2027", "tag": "Contemporary Art", "must": true, "start": "2026-10-31", "end": "2027-03-28", "verified": "Dec 2026", "desc": "A retrospective of about 80 works on Mariko Mori's blend of art, science and metaphysics: interactive installations, sculpture, video, photography, drawing and performance. Her first exhibition in Japan since 2002.", "url": "https://www.mori.art.museum/en/exhibitions/marikomori/index.html"},
+  {"id": 48, "title": "What a Wonderful World: Masterworks from the Musée d'Orsay", "venue": "Tokyo Metropolitan Art Museum", "city": "Tokyo", "country": "Japan", "dates": "14 Nov 2026 - 28 Mar 2027", "tag": "Painting", "must": false, "start": "2026-11-14", "end": "2027-03-28", "verified": "Dec 2026", "desc": "A special exhibition of masterworks from the Musée d'Orsay, marking the Tokyo Metropolitan Art Museum's 100th anniversary.", "url": "https://www.tobikan.jp/en/exhibition/index.html"},
+  {"id": 49, "title": "The Brockman Gallery: Los Angeles, 1967-1990", "venue": "LACMA", "city": "Los Angeles", "country": "USA", "dates": "18 Oct 2026 - 24 Jan 2027", "tag": "Contemporary Art", "must": false, "start": "2026-10-18", "end": "2027-01-24", "verified": "Dec 2026", "desc": "An exhibition on the Brockman Gallery and its place in Los Angeles art, 1967 to 1990.", "url": "https://www.lacma.org/art/exhibitions/upcoming"},
+  {"id": 50, "title": "The Making of a Medieval Manuscript", "venue": "Getty Center", "city": "Los Angeles", "country": "USA", "dates": "4 Aug 2026 - 14 Mar 2027", "tag": "Medieval Art", "must": false, "start": "2026-08-04", "end": "2027-03-14", "verified": "Dec 2026", "desc": "On view at the Getty Center, which closes to the public for about a year from 15 March 2027 for modernisation work.", "url": "https://www.getty.edu/news/exhibitions-look-ahead-press/"},
+  {"id": 51, "title": "Takashi Murakami", "venue": "Art Gallery of New South Wales", "city": "Sydney", "country": "Australia", "dates": "5 Dec 2026 - 18 Jul 2027", "tag": "Contemporary Art", "must": true, "start": "2026-12-05", "end": "2027-07-18", "verified": "Dec 2026", "desc": "Takashi Murakami's Australian-first retrospective, part of the Sydney International Art Series. One Art Pass also covers Philippe Parreno at the MCA.", "url": "https://www.sydney.com/destinations/sydney/sydney-city/city-centre/events/takashi-murakami"},
+  {"id": 52, "title": "Philippe Parreno: 5 Moons", "venue": "Museum of Contemporary Art Australia", "city": "Sydney", "country": "Australia", "dates": "21 Nov 2026 - 26 Apr 2027", "tag": "Contemporary Art", "must": false, "start": "2026-11-21", "end": "2027-04-26", "verified": "Dec 2026", "desc": "Transforms the MCA into a living artwork. Part of the Sydney International Art Series.", "url": "https://www.sydney.com/jp/events/sydney-international-art-series"},
+  {"id": 53, "title": "Myths and Monsters: The Art of Fantasy in Asia", "venue": "M+", "city": "Hong Kong", "country": "Hong Kong", "dates": "17 Oct 2026 - 4 Apr 2027", "tag": "Contemporary Art", "must": false, "start": "2026-10-17", "end": "2027-04-04", "verified": "Dec 2026", "desc": "A special exhibition at M+ on the art of fantasy in Asia.", "url": "https://www.mplus.org.hk/en/exhibitions/"},
+  {"id": 54, "title": "Hong Kong: Here and Beyond 2027", "venue": "M+", "city": "Hong Kong", "country": "Hong Kong", "dates": "13 Mar - 8 Aug 2027", "tag": "Contemporary Art", "must": false, "start": "2027-03-13", "end": "2027-08-08", "verified": "Dec 2026", "desc": "Traces Hong Kong's visual culture from the 1970s to now through more than fifty artists and makers, across contemporary art, architecture and moving image.", "url": "https://www.mplus.org.hk/en/exhibitions/hong-kong-here-and-beyond-2027/"}
+];
+
+window.OPP=[
+  {id:1,title:"Ucross Foundation Residency",org:"Ucross Foundation",deadline:"15 Jul 2026",iso:"2026-07-15",type:"Residency",award:"Fully funded",country:"USA",urgent:false,desc:"Spring cycle open May 1 - July 15. Uninterrupted time on 20,000 Wyoming acres. Studio, housing and meals included. All disciplines welcome.",url:"https://ucross.org"},
+  {id:2,title:"Eliza Moore Fellowship",org:"Oak Spring Garden Foundation",deadline:"31 May 2026",iso:"2026-05-31",type:"Grant",award:"$10,000",country:"International",urgent:true,desc:"Annual $10,000 for one early-career artist developing work on plants, gardens or landscapes. 2-5 week stay at Oak Spring, Virginia.",url:"https://osgf.org"},
+  {id:3,title:"YICCA International Art Prize",org:"YICCA",deadline:"31 May 2026",iso:"2026-05-31",type:"Open Call",award:"4,500 EUR pool",country:"International",urgent:true,desc:"Open to all media, geared toward emerging artists. International visibility, online exhibition and prize money.",url:"https://yicca.org"},
+  {id:4,title:"Headlands Center Residency",org:"Headlands Center for the Arts",deadline:"1 Jun 2026",iso:"2026-06-01",type:"Residency",award:"Fully funded",country:"USA",urgent:true,desc:"50 fully sponsored residencies per year. Studio, chef-prepared meals, housing, travel and living expenses. Sausalito, California.",url:"https://headlands.org"},
+  {id:5,title:"Artflow Prize",org:"Artflow Studio",deadline:"31 May 2026",iso:"2026-05-31",type:"Open Call",award:"200 GBP + Exhibition",country:"International",urgent:true,desc:"Cash prize, group exhibition, published interview and Artsy promotional feature. One of the most accessible international prizes.",url:"https://artflowstudio.com"},
+  {id:6,title:"Emptiness 2026 Art Awards",org:"Exhibizone",deadline:"Jun 2026",iso:"2026-06-30",type:"Open Call",award:"Artsy feature + Catalogue",country:"International",urgent:false,desc:"5th edition. Theme: solitude, serenity and existential depth. Artsy feature, global promotion, catalogue and editorial reviews.",url:"https://exhibizone.com/emptiness"},
+  {id:7,title:"European Solidarity Residency",org:"On the Move",deadline:"Jun 2026",iso:"2026-06-30",type:"Residency",award:"Fully funded",country:"Europe",urgent:false,desc:"Fully funded cross-border residency for early-career curators and cultural professionals in EU member states.",url:"https://on-the-move.org"},
+  {id:8,title:"Earthwise - Curious Encounters 5",org:"Earthwise",deadline:"Jun 2026",iso:"2026-06-30",type:"Residency",award:"Studio + housing",country:"Denmark",urgent:false,desc:"For visual and performing artists interested in ecological practices. Fifth edition. Studio, housing and meals included.",url:"https://earthwise.dk"},
+  {id:9,title:"DongGang International Photo Festival",org:"DongGang Photo Festival",deadline:"Jun 2026",iso:"2026-06-30",type:"Open Call",award:"Exhibition in Korea",country:"South Korea",urgent:false,desc:"24th edition. Theme: The Silence that Shapes. Work exhibited across the festival run in South Korea, July to October 2026.",url:"https://dgphoto.kr"},
+  {id:10,title:"Rele Arts Foundation",org:"Rele Arts Foundation",deadline:"Jul 2026",iso:"2026-07-31",type:"Residency",award:"Residency + exhibition",country:"Nigeria",urgent:false,desc:"For African and Diaspora visual artists. 2027 edition - apply July 2026. One of the most competitive opportunities on the continent.",url:"https://releartsfoundation.org"},
+  {id:11,title:"Pollock-Krasner Foundation Grant",org:"Pollock-Krasner Foundation",deadline:"Rolling",iso:null,type:"Grant",award:"Up to $50,000",country:"International",urgent:false,desc:"For painters, sculptors and printmakers in financial hardship or needing to complete a body of work.",url:"https://pkf.org"},
+  {id:12,title:"Gottlieb Foundation Emergency Grant",org:"Adolph and Esther Gottlieb Foundation",deadline:"Rolling",iso:null,type:"Grant",award:"Up to $15,000",country:"International",urgent:false,desc:"One-time grant for artists facing catastrophic unforeseen events. Response within 8-10 weeks.",url:"https://gottliebfoundation.org"},
+  {id:14,title:"Sharpe-Walentas Studio Program",org:"Sharpe-Walentas",deadline:"Rolling",iso:null,type:"Residency",award:"Free studio 11 months",country:"USA",urgent:false,desc:"Rent-free studio in Brooklyn for 11 months. For professional visual artists aged 21+, US residents.",url:"https://studioprogram.org"},
+  {id:15,title:"De Ateliers Amsterdam",org:"De Ateliers",deadline:"Rolling",iso:null,type:"Residency",award:"Studio + tutoring",country:"Netherlands",urgent:false,desc:"Two-year post-academic program in Amsterdam with weekly studio conversations with international tutors.",url:"https://de-ateliers.nl"},
+  {id:16,title:"Kala Art Institute Residency",org:"Kala Art Institute",deadline:"Rolling",iso:null,type:"Residency",award:"Subsidised studio",country:"USA",urgent:false,desc:"Subsidised residencies and fully funded fellowships. Berkeley, California. One of the USA's most respected printmaking centres.",url:"https://kala.org"},
+  {id:17,title:"Goethe-Institut Mobility Grants",org:"Goethe-Institut",deadline:"Rolling",iso:null,type:"Grant",award:"Mobility funding",country:"International",urgent:false,desc:"For artists and cultural professionals working between Sub-Saharan Africa and Europe. Rolling applications via national offices.",url:"https://goethe.de"},
+  {id:19,title:"Kyoto Retreat",org:"Creative Capital",deadline:"Rolling",iso:null,type:"Residency",award:"Flights + $800 stipend",country:"Japan",urgent:false,desc:"Four weeks in Kyoto for research and inspiration. Roundtrip flight and $800 USD stipend included.",url:"https://creative-capital.org"},
+  {id:20,title:"Proyecto ace Micro-Residencies",org:"Proyecto ace",deadline:"Rolling",iso:null,type:"Residency",award:"Studio + support",country:"Argentina",urgent:false,desc:"Year-round micro-residencies in Buenos Aires. Production, Exploration and Micro formats. Open calls four times a year.",url:"https://proyectoace.org"},
+  {id:22,title:"PitturiAmo - ArTour Exhibition Programme",org:"PitturiAmo",deadline:"Rolling",iso:null,type:"Open Call",award:"Gallery exhibitions + online visibility",country:"Italy / International",urgent:false,desc:"Exhibition programme placing artists in galleries across Rome, Milan, Naples, Cannes and beyond. Physical exhibition plus 12 months online visibility across the PitturiAmo network. Note: participation fee applies. Free membership available.",url:"https://www.pitturiamo.it/artour-en/"},
+  {id:23,title:"Cité internationale des arts - 2-12 Programme",org:"Cité internationale des arts",deadline:"16 Aug 2026",iso:"2026-08-16",type:"Residency",award:"Studio residency in Paris, 2 to 12 months",country:"France / International",urgent:false,desc:"The world's largest arts residence in the heart of Paris. Open to French and foreign artists, curators and researchers with at least 5 years experience in visual arts, music, writing, cinema, theatre or literature. Studio spaces from 265 to 680 euros per month. Residencies run September 2026 to August 2027. Must not have held a residency at the Cite in the last two years.",url:"https://www.citeinternationaledesarts.fr/en/appels-a-candidature/2-12/"},
+  {id:24,title:"MacDowell Fellowship",org:"MacDowell",deadline:"10 Feb 2027",iso:"2027-02-10",type:"Residency",award:"Studio, housing and meals - no residency fees",country:"USA",urgent:false,desc:"One of the most prestigious artist residencies in the world. Applications for residencies from September 2027 to February 2028 open on 19 January 2027; the deadline is 10 February 2027 at 5pm ET. Residencies last two to eight weeks and come with a private studio, housing and meals. Need-based financial assistance is available to domestic and international artists. Open to architects, filmmakers, writers, composers, visual artists and interdisciplinary artists. The sole criterion for acceptance is artistic excellence.",url:"https://www.macdowell.org/apply"},
+  {id:25,title:"Queens Museum Fellowship",org:"Queens Museum",deadline:"28 Sep 2026",iso:"2026-09-28",type:"Fellowship",award:"$20,000 + solo exhibition at Queens Museum 2028",country:"USA",urgent:false,desc:"Two visual artists receive $20,000 each plus professional development consultations and mentorship from a New York-based established artist. Fellowships culminate in solo project exhibitions at the Queens Museum in 2028.",url:"https://www.queensmuseum.org"},
+  {id:26,title:"Art Omi Artists Residency 2027",org:"Art Omi",deadline:"14 Sep 2026",iso:"2026-09-14",type:"Residency",award:"Fully funded residency in rural New York",country:"USA / International",urgent:false,desc:"Art Omi invites artists, critics and curators from around the world to gather in rural New York to experiment, collaborate and share ideas. Concentrated time for creative work balanced with cultural exchange. Applications open 14 August to 14 September 2026 for 2027 residency.",url:"https://artomi.org/residencies/art/"},
+  {id:27,title:"Nuditas 2026 - Juried Exhibition",org:"Exhibizone",deadline:"13 Aug 2026",iso:"2026-08-13",type:"Open Call",award:"International exhibition + Artsy feature + catalogue",country:"International",urgent:false,desc:"5th annual juried exhibition celebrating the human form in all its expressions. Open to figurative and abstract works exploring identity, body positivity, spirituality, mythology, emotion and vulnerability. Selected artists featured on Artsy and published in the official catalogue.",url:"https://www.exhibizone.com/nuditas"},
+  {id:29,title:"Innovate Grant - Art and Photography",org:"Innovate Grant",deadline:"Rolling quarterly",iso:null,type:"Grant",award:"$1,800 per quarter for one visual artist and one photographer",country:"International",urgent:false,desc:"Two $1,800 grants awarded each quarter - one to a visual artist and one to a photographer. 18 applicants receive honourable mentions and website features. International artists working in any medium are eligible. All applicants retain full rights to submitted work.",url:"https://www.innovategrant.com"},
+  {id:30,title:"Wassaic Project Artist Residency 2027",org:"Wassaic Project",deadline:"10 Aug 2026",iso:"2026-08-10",type:"Residency",award:"Residency on sliding scale $0 to $900",country:"USA",urgent:false,desc:"Summer and winter residencies in Wassaic, New York. Sliding scale fee from $0 to $900 making it one of the most accessible residencies available. Community-focused environment with exhibitions and public programming.",url:"https://www.wassaicproject.org"},
+  {id:31,title:"Women's Studio Workshop Residency Grant",org:"Women's Studio Workshop",deadline:"Rolling",iso:null,type:"Residency",award:"$350/week stipend + housing + 24/7 studio access",country:"International",urgent:false,desc:"Six to eight week residency for artists to create new work in intaglio, letterpress, papermaking, screenprinting or photography. Includes weekly stipend, up to $500 for materials, up to $250 for travel within the US, free onsite housing and 24/7 studio access.",url:"https://www.wsworkshop.org"},
+  {id:32,title:"Lee Ufan Arles / Maison Guerlain Prize",org:"Lee Ufan Arles / Maison Guerlain",deadline:"14 Sep 2026",iso:"2026-09-14",type:"Residency",award:"Residency + exhibition + prize",country:"France",urgent:false,desc:"Art and environment prize residency and exhibition in Arles, France. In partnership with Maison Guerlain. Focuses on the relationship between art, nature and the environment. One of the most distinctive residency prizes in France.",url:"https://www.leeufanarles.com"},
+  {id:33,title:"Quarantine Art Programme - Menorca",org:"Quarantine",deadline:"Rolling",iso:null,type:"Residency",award:"Week-long intensive + 3 private mentorships",country:"Spain",urgent:false,desc:"A week-long intensive art programme on an 18th-century quarantine island off the coast of Menorca. Open to beginners and professionals alike. Three private mentorships, 12+ hours of activity per day. Phones are banned. Described as purgatory for artists - in the best sense.",url:"https://www.quarantineartprogramme.com"},
+  {id:34,title:"Residencia Corazon - Buenos Aires",org:"Residencia Corazon",deadline:"Rolling",iso:null,type:"Residency",award:"1 to 3 month residency from $800 to $1,500 per month",country:"Argentina",urgent:false,desc:"Artist-run residency in La Plata, Argentina - a home for artists since 2006. Welcomes visual artists, writers, curators and creative researchers from around the world. Each stay fully personalised. One of the most welcoming residencies in South America.",url:"https://www.residenciacorazon.com"},
+  {id:37,title:"CUSP Programme - National Gallery of Iceland",org:"National Gallery of Iceland",deadline:"28 Sep 2026",iso:"2026-09-28",type:"Residency",award:"European cooperation residency funded by Creative Europe",country:"Iceland / Europe",urgent:false,desc:"European cooperation project funded through Creative Europe's Culture grant. Seeks applications from international artists for residency in Iceland. One of the few Creative Europe funded residency programmes open to visual artists from outside the EU.",url:"https://www.listasafn.is"},
+  {id:39,title:"Delfina Foundation Open Call - India",org:"Delfina Foundation",deadline:"Rolling",iso:null,type:"Residency",award:"Fully funded residency in London",country:"India / UK",urgent:false,desc:"In partnership with The Charles Wallace India Trust and The Inlaks Shivdasani Foundation. Welcomes applications from contemporary visual artists from India for residency in London. One of the most important residencies connecting South Asian artists with the European art world.",url:"https://www.delfinafoundation.com"},
+  {id:41,title:"Moku Art Studio Virtual Residency",org:"Moku Art Studio",deadline:"9 Aug 2026",iso:"2026-08-09",type:"Residency",award:"Virtual residency - live sessions, mentorship and community",country:"International",urgent:false,desc:"Virtual residency accessible from anywhere in the world. Live sessions, group conversations, mentorship and shared learning. Designed for artists who cannot relocate but want the structure and community of a residency programme. No travel, visas or relocation required.",url:"https://www.mokuartstudio.com"},
+  {id:44,title:".ART Award 2026",org:".ART Domains",deadline:"1 Nov 2026",iso:"2026-11-01",type:"Prize",award:"$15,000 cash + residencies in France and Spain + Whitewall Magazine feature. Total value $50,000+",country:"International",urgent:false,desc:"The most comprehensive art prize of 2026. Grand Prize of $15,000 cash plus a residency at Chateau du Fresne in France, a residency at Anfitrion in Spain, an editorial feature in Whitewall Magazine, and a premium .ART domain worth $10,000. Total prize value exceeds $50,000. Open internationally to artists in all disciplines.",url:"https://award.art"},
+  {id:45,title:"Foundwork Artist Prize 2026",org:"Foundwork",deadline:"25 Sep 2026",iso:"2026-09-25",type:"Prize",award:"$10,000 unrestricted grant + $1,000 micro-grants for 3 shortlisted artists",country:"International",urgent:false,desc:"Annual juried award for emerging and mid-career artists working in any media. One honoree receives an unrestricted $10,000 grant plus studio visits with five international jurors. Three shortlisted artists each receive a $1,000 micro-grant. Artists must maintain a published profile on Foundwork with at least 6 works and an artist statement. Entry fee $18.",url:"https://www.foundwork.art"},
+  {id:48,title:"SIM Residency Reykjavik",org:"SIM - Association of Icelandic Visual Artists",deadline:"Rolling",iso:null,type:"Residency",award:"Self-funded studio residency in Reykjavik from ISK 85,000/month",country:"Iceland",urgent:false,desc:"Studio residencies in the heart of Reykjavik for visual artists, designers and architects from anywhere in the world. SIM provides studios in a building shared with Icelandic artists, fostering exchange and collaboration. One of the best entry points into the Nordic art scene.",url:"https://sim.is/residency/"},
+  {id:49,title:"Recology Artist in Residence - San Francisco",org:"Recology",deadline:"Rolling",iso:null,type:"Residency",award:"$500/month stipend + unlimited access to discarded materials",country:"USA",urgent:false,desc:"One of the most unusual residencies in the world. Artists receive a $500 monthly stipend and unlimited access to Recology's San Francisco transfer station to collect discarded materials for their practice. Running since 1990. Past residents include Squeak Carnwath and Barry McGee. Culminates in a public exhibition.",url:"https://www.recology.com/recology-san-francisco/artist-in-residence/"},
+  {id:50,title:"British Art Prize 2026",org:"Artists and Illustrators Magazine / Staedtler",deadline:"7 Aug 2026",iso:"2026-08-07",type:"Prize",award:"Prize fund worth over 10,000 GBP + solo show at Panter and Hall + Oxo Gallery exhibition",country:"International",urgent:false,desc:"One of the UK's most exciting annual art competitions open to amateur, emerging and professional artists worldwide. All styles and media except AI art. Winners receive cash, art materials and a solo exhibition at Panter and Hall's Cecil Court Gallery. All shortlisted works exhibited at Oxo Gallery October 21-25, 2026. Winners featured in a 10-page editorial in Artists and Illustrators magazine.",url:"https://www.artistsandillustrators.co.uk/british-art-prize"},
+  {"id": 51, "title": "Mamidakis Foundation Art Prize 2027", "org": "G. & A. Mamidakis Foundation", "deadline": "30 Dec 2026", "iso": "2026-12-30", "type": "Prize", "award": "Site-specific commission, permanent display in Crete", "country": "Greece / International", "urgent": false, "desc": "Open call for Greek and international artists to propose a large-scale, site-specific sculptural installation for permanent outdoor display in Agios Nikolaos, Crete. The Foundation provides financial support to realise the work, which becomes part of its collection, and covers transport of the work, a return ticket to Crete, accommodation and meals for the selected artist. Apply only through the form on the Foundation's website. Deadline 11:59pm Greek time.", "url": "https://gnamamidakisfoundation.org"},
+  {"id": 52, "title": "JAM on the Marsh Festival Open Call 2027", "org": "JAM on the Marsh", "deadline": "4 Jan 2027", "iso": "2027-01-04", "type": "Open Call", "award": "Free participation, keep 100% of sales", "country": "UK", "urgent": false, "desc": "Open to UK-based artists aged 18 and over at any career stage. Selected artists show in a matched Romney Marsh venue during the July 2027 festival programme, with free entry and participation and 100% of income from any artwork sales.", "url": "https://www.jamconcert.org/call-for-artists"},
+  {"id": 53, "title": "Forma Viva International Symposium of Sculptors 2027", "org": "Forma Viva, Kostanjevica na Krki", "deadline": "11 Jan 2027", "iso": "2027-01-11", "type": "Open Call", "award": "Artist fee + work placed in the sculpture park", "country": "Slovenia", "urgent": false, "desc": "Open call to take part in the International Symposium of Sculptors Forma Viva in July 2027 at the working site in Kostanjevica na Krki, Slovenia. Open to everyone. Selected artists create an original work, receive a fee and see it placed in the Forma Viva sculpture park. The listing does not state the amount of the fee.", "url": "https://www.galerija-bj.si/en/dogodki/javni-natecaj-za-mednarodni-simpozij-kiparjev-forma-viva-202/"},
+  {"id": 54, "title": "Elles & Cité Residency Call", "org": "Cité internationale des arts", "deadline": "18 Jan 2027", "iso": "2027-01-18", "type": "Residency", "award": "Residency in Paris - see programme page", "country": "France", "urgent": false, "desc": "Open call at the Cité internationale des arts in Paris, run with the Ministry of Culture, ADAGP and the Neuflize OBC Corporate Foundation. Deadline 18 January 2027. Eligibility and terms are on the Cité's programme page - check them before applying.", "url": "https://www.citeinternationaledesarts.fr"},
+  {"id": 55, "title": "CONTACT Photography Festival - Open Call Exhibitions 2027", "org": "CONTACT Photography Festival", "deadline": "18 Jan 2027", "iso": "2027-01-18", "type": "Open Call", "award": "Festival listing for your exhibition", "country": "Canada", "urgent": false, "desc": "Register an artist- or community-organised exhibition in the 31st edition of CONTACT, 1-31 May 2027. Any venue accessible to the public in the Greater Toronto Area is eligible, including outdoor spaces and storefront windows. Open to emerging and experienced photographers worldwide. Check the festival site for any registration fee.", "url": "https://contactphoto.com"},
+  {"id": 56, "title": "Re:Create Europe Residencies 2027", "org": "European Alliance of Academies", "deadline": "31 Jan 2027", "iso": "2027-01-31", "type": "Residency", "award": "Accommodation, travel, per diems, production support", "country": "Bulgaria / Poland", "urgent": false, "desc": "Residencies on recovery from war and aggression: Burgas, Bulgaria (April, September or October 2027) and Kraków, Poland (31 March - 30 April 2027). For emerging artists and cultural practitioners with roughly one to five years of professional experience who are citizens or permanent residents of a Creative Europe country. Funding differs by residency.", "url": "https://allianceofacademies.eu/open-calls/"},
+  {"id": 57, "title": "Neoteric Abstract XV", "org": "SlowArt - Limner Gallery", "deadline": "31 Jan 2027", "iso": "2027-01-31", "type": "Open Call", "award": "Exhibition at Limner Gallery, 15 Apr - 8 May 2027", "country": "USA", "urgent": false, "desc": "Juried exhibition open to all forms of abstraction, from the geometric to the lyrical, the precise to the raw. Held at the Limner Gallery in Hudson, New York. Check the listing for the entry fee.", "url": "https://dos.fl.gov/cultural/info-and-opportunities/jobs-and-opportunities/find-an-opportunity/neoteric-abstract-xv-limner-gallery-exhibition/"}
+];
+
+
+var today = new Date();
+var REVIEWED = '18 Dec 2026';
+var DAY = 86400000;
+var LIVE_EXH = window.EXH.filter(function(e){ return !e.end || new Date(e.end).getTime() >= today.getTime() - DAY; });
+function started(e){ return !e.start || new Date(e.start).getTime() <= today.getTime(); }
+LIVE_EXH.sort(function(a,b){
+  var ra = started(a) ? 0 : 1, rb = started(b) ? 0 : 1;
+  if(ra !== rb) return ra - rb;
+  if(ra === 0){
+    var ea = a.end ? new Date(a.end).getTime() : 9e15, eb = b.end ? new Date(b.end).getTime() : 9e15;
+    return ea - eb;
+  }
+  return new Date(a.start) - new Date(b.start);
+});
+var LIVE_OPP = window.OPP.filter(function(o){ return !o.iso || new Date(o.iso).getTime() >= today.getTime() - DAY; });
+LIVE_OPP.sort(function(a,b){
+  var ta = a.iso ? new Date(a.iso).getTime() : 9e15, tb = b.iso ? new Date(b.iso).getTime() : 9e15;
+  return ta - tb;
+});
+function setStats(){
+  var seen = {}, n = 0;
+  LIVE_EXH.concat(LIVE_OPP).forEach(function(x){
+    String(x.country || '').split('/').forEach(function(c){
+      c = c.trim();
+      if(c && c !== 'International' && c !== 'Europe' && !seen[c]){ seen[c] = 1; n++; }
+    });
+  });
+  var vals = {'st-exh':LIVE_EXH.length,'ab-exh':LIVE_EXH.length,'st-opp':LIVE_OPP.length,'ab-opp':LIVE_OPP.length,'st-cty':n,'ab-cty':n};
+  for(var k in vals){ var el = document.getElementById(k); if(el) el.textContent = vals[k]; }
+  setTicker();
+}
+function setTicker(){
+  var t = document.getElementById('tick-track');
+  if(!t) return;
+  var items = [];
+  LIVE_OPP.filter(function(o){return o.iso;}).slice(0,4).forEach(function(o){ items.push('Closes ' + o.deadline + ': ' + o.title); });
+  LIVE_EXH.filter(started).slice(0,3).forEach(function(e){ items.push(e.city + ': ' + e.title); });
+  LIVE_EXH.filter(function(e){return !started(e);}).slice(0,3).forEach(function(e){ items.push('Opening ' + String(e.dates).split(' - ')[0] + ': ' + e.title); });
+  t.textContent = '';
+  for(var pass = 0; pass < 2; pass++){
+    items.forEach(function(s){ var sp = document.createElement('span'); sp.textContent = s; t.appendChild(sp); });
+  }
+}
+
+function daysLeft(iso){
+  if(!iso) return null;
+  return Math.round((new Date(iso) - today) / 86400000);
+}
+
+function exhRow(e, compact){
+  var dl = daysLeft(e.end);
+  var badge = e.must ? '<div class="exh-must">Must-see</div>' : '<div class="exh-tag-pill">'+e.tag+'</div>';
+  var desc = compact ? '' : '<div class="exh-desc">'+e.desc+'</div>';
+  var soonStyle = 'font-family:Inter,sans-serif;font-size:9px;text-transform:uppercase;color:#14264f;margin-top:4px';
+  var soon = '';
+  if(!started(e)){
+    var ds = Math.round((new Date(e.start) - today) / DAY);
+    if(ds <= 30) soon = '<div style="'+soonStyle+'">Opening soon</div>';
+  } else if(dl !== null && dl <= 14){
+    soon = '<div style="'+soonStyle+'">Closing soon</div>';
+  }
+  return '<div class="exh-row" data-exh="'+e.id+'">'
+    + '<div class="exh-left"><div class="exh-city">'+e.city+'</div><div class="exh-venue">'+e.venue+'</div>'+badge+'</div>'
+    + '<div class="exh-mid"><div class="exh-title">'+e.title+'</div>'+desc+'</div>'
+    + '<div class="exh-right"><div class="exh-dates">'+e.dates+'</div>'+soon+'<div class="exh-arrow">&#8594;</div></div>'
+    + '</div>';
+}
+
+function oppCls(o){
+  if(!o.iso) return 'rolling';
+  var d = daysLeft(o.iso);
+  return (d !== null && d <= 14) ? 'soon' : 'normal';
+}
+
+function oppRow(o){
+  var cls = oppCls(o);
+  return '<div class="opp-row" data-opp="'+o.id+'">'
+    + '<div><div class="opp-title">'+o.title+'</div><div class="opp-title-sub">'+o.org+'</div></div>'
+    + '<div class="opp-type">'+o.type+'</div>'
+    + '<div class="opp-award">'+o.award+'</div>'
+    + '<div class="opp-dl '+cls+'">'+o.deadline+'</div>'
+    + '</div>';
+}
+
+function oppMob(o){
+  var cls = oppCls(o);
+  return '<div class="opp-card-mob" data-opp="'+o.id+'">'
+    + '<div class="opp-card-mob-top"><div class="opp-card-mob-title">'+o.title+'</div><div class="opp-card-mob-dl '+cls+'">'+o.deadline+'</div></div>'
+    + '<div class="opp-card-mob-foot"><div class="opp-card-mob-org">'+o.org+'</div><div class="opp-card-mob-type">'+o.type+'</div></div>'
+    + '</div>';
+}
+
+function showPage(page){
+  var pids = ['p-home','p-exh','p-opp','p-rights','p-about','p-legal'];
+  var i;
+  for(i=0;i<pids.length;i++){
+    var el = document.getElementById(pids[i]);
+    if(el) el.style.display = 'none';
+  }
+  var t = document.getElementById('p-'+page);
+  if(t) t.style.display = 'block';
+
+  var nids = ['nl-home','nl-exh','nl-opp','nl-rights','nl-about'];
+  for(i=0;i<nids.length;i++){
+    var n = document.getElementById(nids[i]);
+    if(n) n.classList.remove('active');
+  }
+  var a = document.getElementById('nl-'+page);
+  if(a) a.classList.add('active');
+
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+  try { history.replaceState(null, '', page === 'home' ? location.pathname : '#' + page); } catch(err) {}
+
+  if(page==='exh') renderExh(null);
+  else if(page==='opp') renderOpp(null);
+  else if(page==='home') renderHome();
+}
+
+
+// ══════════ ATLAS MAP ══════════
+var MAP_XY = {
+  'Paris':[2.35,48.86],'London':[-0.13,51.51],'Venice':[12.32,45.44],'Basel':[7.59,47.56],'Florence':[11.26,43.77],
+  'Copenhagen':[12.57,55.68],'Berlin':[13.4,52.52],'Madrid':[-3.7,40.42],'Z\u00fcrich':[8.54,47.38],
+  'New York':[-74.0,40.71],'Tokyo':[139.65,35.68],'Los Angeles':[-118.24,34.05],'Sydney':[151.21,-33.87],'Hong Kong':[114.17,22.32]
+};
+var MAP_CATS = [
+  {k:'painting',pig:'Cadmium yellow',label:'Painting and drawing',c:'#f2b705'},
+  {k:'photo',pig:'Ultramarine',label:'Photography',c:'#2f5bd0'},
+  {k:'sculpt',pig:'Viridian',label:'Sculpture',c:'#1f8a5b'},
+  {k:'contemp',pig:'Cerulean',label:'Contemporary',c:'#5fa8e6'},
+  {k:'design',pig:'Sap green',label:'Fashion and design',c:'#9cc24a'},
+  {k:'fair',pig:'Prussian blue',label:'Art fairs',c:'#14264f'},
+  {k:'heritage',pig:'Naples yellow',label:'Heritage',c:'#e3c46a'}
+];
+var MAP_TAGCAT = {'Painting':'painting','Impressionism':'painting','Abstract Exp.':'painting','Abstract':'painting','Surrealism':'painting','Drawing':'painting',
+  'Photography':'photo','Sculpture':'sculpt','Contemporary Art':'contemp','Conceptual Art':'contemp','Performance Art':'contemp','Street Art':'contemp',
+  'Fashion':'design','Design':'design','Art Fair':'fair','Medieval Art':'heritage'};
+function mapCat(e){ return MAP_TAGCAT[e.tag] || 'contemp'; }
+function mapCatObj(k){ for(var i=0;i<MAP_CATS.length;i++){ if(MAP_CATS[i].k===k) return MAP_CATS[i]; } return MAP_CATS[3]; }
+function mapEsc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+
+// stylised continents (lon,lat). Deliberately low-poly: the map is an engraving, not a survey.
+function mapP(s){ return s.split(' ').map(function(p){ var a=p.split(','); return [parseFloat(a[0]),parseFloat(a[1])]; }); }
+var MAP_LAND = [
+ // Eurasia
+ '-8.9,37 -9.5,38.7 -8.8,41 -9.3,43 -8,43.7 -5,43.5 -1.8,43.4 -1.2,46 -2.3,47.2 -4.7,48.4 -1.5,48.7 -1.6,49.7 0.1,49.5 1.6,50.8 3.4,51.4 4.5,52.5 5,53.4 8.5,53.7 8.1,55.5 8.1,56.8 8.6,57.1 10.6,57.7 10.5,56.5 10.3,55 9.9,54.5 11,54 14,54 16.5,54.5 19.5,54.4 21,55 21,56.5 22,57.6 24,57.1 24.4,58.4 23.5,59.2 28,59.5 30,60 25,60.2 22.5,60 21.5,61.5 21.4,63 24.5,65 25.4,65.6 22,65.7 21,64.5 18.5,62.7 17.2,61.2 17.2,60.7 18.8,59.9 18.9,59.3 16.5,57.5 16.5,56.5 14.5,56.1 13,55.3 12.7,56.5 11.8,58 11.2,59 10.7,59.9 7,58 5.5,58.8 5,60.5 5.9,62.5 8,63.5 10.5,64.5 12.5,66 14.5,67.8 16.5,69 19,70 23,70.8 27,71 31,70.3 33,69.4 41,67.5 44,66.5 47,67.5 54,68.5 60,69.5 66,69 68,72 73,72.8 80,73.5 87,75 100,76.2 104,77.6 113,74 125,73.5 130,71 140,72.5 150,71.5 160,70 170,70 180,68.8 180,65 172,61 165,60.2 163,57.5 162,54.5 158.5,52.5 156.7,51 156,54 155.5,57 157,59 154,59.5 150,59.3 143,59.2 140,57.5 137,54 141,53 141,50 140.5,48 138,46 135,43.5 131,42.5 129.7,41 128,39.8 129.3,37 129.4,35.3 126.5,34.4 126.3,36.8 125,38 125,39.5 123,39.8 121.2,38.9 121.7,40.6 119.5,39.9 117.8,38.9 119,37.3 122.5,37.4 120.5,36 119.5,35 121.8,32.5 121.9,30.8 122,29.8 120.5,27 119.5,25.3 117,23.3 114,22.3 111,21.5 109.8,21.2 108.5,21.7 106.7,20.5 105.8,19 106.7,17.5 108.5,15.5 109.2,13 109.3,11.5 107,10.4 105,8.6 104.8,10.2 103.5,10.6 102.3,12.2 100.8,13.4 99.5,10.5 100.3,8.3 101.3,6.8 103.4,4.5 103.5,1.4 101.3,2.8 100.4,5.5 98.3,8 98.7,10.5 97.6,16.5 94.3,16 94.5,18.5 92.2,21.5 90.5,22.5 88.5,21.7 87,21 86.5,19.8 84.5,18.2 82.3,16.5 80.3,15.5 80.2,13 79.9,10.5 78.2,8.9 77.5,8.1 76.2,10 74.8,12.8 73,16 72.8,19 72.7,21.5 70.5,20.9 68.9,22.3 70,23.5 67.5,24.5 66.5,25.3 62.5,25.2 58,25.6 57,27 55,26.7 51.5,27.8 50,30 48.5,30 48,29.5 50,26.5 51.5,24.5 54,24.2 56.3,26.3 56.8,24.5 58.5,23.6 59.8,22.5 57.8,19 55,17 52,16 49,14.5 45,12.8 43.3,12.7 42.8,15.5 41,19 39,21.7 37,25 35,28 34.9,29.5 35,32 35.8,34.5 36,36 34,36.5 30.5,36.3 28,36.7 27,37.7 26.4,38.3 26.2,39.5 26.1,40.9 24,40.2 23.3,39.2 24,38 23,36.5 22.5,36.4 21.7,37 21.2,38.3 20.2,39.5 19.4,40.4 19.5,41.8 18.5,42.5 17.5,43.2 15.5,44.5 14.3,45.3 13.6,45.1 13.2,45.7 12.3,45.3 12.5,44.2 13.6,43.5 14.5,42.2 16,41.9 18.5,40.2 17.2,40.5 16.6,39.7 17.1,38.9 16.1,38 15.7,38.2 16,39.2 15.5,40 14.8,40.6 14,40.8 13,41.3 12.3,41.8 11.1,42.4 10.5,43.3 9.8,44.1 8.5,44.4 7.4,43.8 6.2,43.1 4.8,43.4 3.2,43.1 3.2,41.8 2.2,41.3 0.8,40.8 -0.3,39.5 0,38.7 -0.7,37.6 -2.1,36.7 -4.4,36.7 -5.6,36 -6.3,36.7 -7.4,37.2',
+ // Africa
+ '32.3,31.3 30,31.1 25,31.6 20,32.2 15,32.3 11,33.3 10,34.5 11,36.9 10.2,37.3 8,36.9 3,36.8 -2,35.1 -5.9,35.8 -6.5,34 -9.6,30.5 -10.2,28.5 -13,27.7 -14.5,26 -16,22 -16.5,19.5 -16.5,16 -17.4,14.7 -15.5,11 -13.5,9.5 -12,7.5 -9,4.8 -7.5,4.3 -4,5.2 -1,4.8 1.5,6.2 3.5,6.4 5.5,5.2 8.5,4.5 9.7,3.5 9.5,1 9.3,-1 11.5,-4 12.3,-6 13.5,-9 13.4,-12.5 12,-17 11.8,-18 14.5,-22.5 15,-27 16.5,-28.5 18.2,-32 18.5,-34.2 20,-34.8 22,-34 25.5,-34 27.5,-33.3 30,-31 32.5,-28.5 32.8,-26 34.5,-24 35.5,-22 35,-20 36.5,-18.5 39,-16.5 40.5,-15 40.5,-11 39.3,-8 39.5,-6.5 40.5,-2.5 42,-0.5 44,1.5 48,5 51,10.8 51,12 46,10.5 43.2,11.5 43,12.7 41.5,14.5 39.5,15.8 38,18.5 37,21 35.5,24 34,27 33,28.5 32.6,29.9',
+ // North America
+ '-168,65.5 -164,68.5 -156,71.3 -148,70.3 -141,69.7 -128,70 -115,68.5 -108,68.5 -98,68 -94,72 -90,68.5 -85,69.5 -82,67 -87,64 -93,61.5 -94.5,58.8 -92.5,57 -85,55.2 -82.5,53 -80,51.3 -79,54.5 -77.5,56.5 -78.5,59 -77,62 -73,62.4 -69.5,59 -65,60 -61.5,56.5 -57,52.5 -56,51.5 -60,50.2 -66,50.2 -64.5,49.1 -64.4,48 -61,45.9 -61,45.3 -64,44.4 -66,43.6 -67,44.8 -70,43.7 -70.5,42.7 -70,41.8 -72,41.2 -74,40.6 -74,39.5 -75.5,38.3 -76,37 -75.5,35.3 -77.5,34.3 -79,33.3 -81,31.5 -81.4,30 -80.3,27 -80,25.4 -81.2,25.2 -82.6,27.5 -82.7,29.2 -84,30 -85.5,29.7 -89,30.2 -90,29.1 -93,29.6 -94.7,29.3 -97.2,27.3 -97.4,25.5 -97.7,22 -96,19 -94.5,18.2 -91.5,18.5 -90.5,21 -87,21.5 -87.5,18 -88.3,16 -84,15.8 -83.4,15 -83.6,11 -82,9 -79.5,9.5 -77.4,8.7 -78,7.5 -80,7.3 -81.5,8.3 -83.5,8.5 -85.7,10 -87.7,13 -91.5,14 -94.5,16.2 -97,15.8 -100,17 -105.5,20 -105.5,22.5 -107.5,24.5 -109.5,26.5 -112.5,29.5 -114.8,31.8 -114.7,30 -112.9,28 -111,25.5 -109.8,23.2 -112,24.5 -114.3,27.5 -115.5,29.8 -116.8,32.5 -118.5,34 -120.6,34.6 -121.9,36.6 -122.5,37.8 -123.8,39.5 -124.4,40.4 -124.1,43 -124,46.2 -124.7,48.4 -123.5,49 -125,50.2 -127.5,51.5 -128.5,52.5 -130.5,54.5 -132.5,56.5 -135,58.5 -137.5,58.8 -140,59.7 -144,60 -148,60.5 -151.5,59.2 -153.5,58.5 -157,56.5 -162,55 -164.8,54.5 -158,58 -161,59.2 -162,60.5 -165,62.5 -164.5,64.5',
+ // Greenland
+ '-73,78 -60,82 -30,83.5 -20,81 -18,77 -20,73 -22,70.5 -26,68.5 -34,66 -40,65 -43,60.5 -48,61 -52,64 -54,67 -54,70 -58,75.5 -66,76.5',
+ // South America
+ '-77.4,8.6 -75.5,10.5 -72,12 -71.5,10.5 -68,10.7 -64,10.5 -62,10.7 -61,8.5 -57,6 -53,5.5 -51,4 -50,1.5 -49.5,0 -48,-1 -44.5,-2.5 -40,-3 -37,-5 -35,-7 -34.9,-8.5 -37,-11 -39,-13.5 -39,-17.5 -40.3,-20.3 -41.8,-23 -44.5,-23.2 -48,-25.5 -48.7,-28 -50,-30 -52,-32.5 -54,-34.5 -56,-34.9 -57.5,-35.5 -57,-38 -62,-39 -62.5,-41 -65,-41 -65,-45 -67.5,-46.5 -66,-48 -68.5,-50.5 -69,-52.5 -68.5,-54.5 -66,-55 -71,-54 -74.5,-52 -75.5,-47 -74,-43 -73.5,-37 -71.6,-32.5 -71.5,-28 -70.3,-23 -70.2,-18.5 -72,-17 -76,-14 -77.5,-11 -79.5,-7.5 -81.2,-5.8 -80.2,-3 -80.8,-0.8 -79.9,1.2 -78.5,2.5 -77.5,4.5 -77.3,7',
+ // Australia, Tasmania, New Zealand
+ '113.5,-22 114,-26 115,-30 115.5,-33.5 118,-35 123.5,-33.8 126,-32.3 131,-31.5 134,-32.7 135.8,-34.8 137.7,-33.2 138,-35.5 139.7,-37.5 140.5,-38 143.5,-38.8 146,-39 148,-37.8 150,-37.2 151.2,-33.9 153,-31 153.5,-28 153,-25.5 150.5,-22.5 148.5,-20 146,-18.8 145.5,-15 143.5,-14 142.5,-10.7 141.5,-13 141.7,-16.5 139.5,-17.5 136.8,-15.8 135.5,-14.7 132.5,-11.5 130,-12.5 129,-14.8 126.5,-14.2 123.5,-17 121.5,-19 117,-20.7 114.5,-21.8',
+ '144.7,-40.8 148.3,-40.9 148,-43.2 146,-43.6 145.2,-42.3',
+ '172.7,-34.5 174.5,-36.5 176,-37.7 178.5,-37.7 177,-39.5 175.2,-41.5 174.8,-39.5 173.8,-39.3 174.5,-37.5',
+ '172.7,-40.5 174,-41.2 173,-43.5 171,-44.5 169,-46.5 166.5,-46 168.5,-44 170.5,-42.5 171.5,-41.7',
+ // islands
+ '-5.7,50 -3.5,50.3 -1.5,50.7 1.4,51.2 1.7,52.7 0.2,53.5 -0.2,54.5 -1.5,55.5 -2.2,56.5 -1.8,57.6 -3.5,57.7 -4,58.6 -5,58.6 -6.2,57.5 -5.5,56 -5.1,55.3 -4.8,54.8 -3.2,54.9 -3,53.5 -4.5,53.3 -4.2,52.5 -5.2,51.8 -3,51.4 -4.2,51.2 -5.1,50.4',
+ '-6,52.2 -6.1,53.8 -5.8,54.7 -7.3,55.3 -8.4,54.4 -10,54 -10,52 -8.5,51.6 -6.5,52',
+ '-24,65.5 -22,66.4 -16,66.5 -13.5,65 -15,64.2 -20,63.4 -22.5,63.8',
+ '130.9,34 132.5,34.3 135,34.6 135.5,33.5 137,34.6 139.8,35 140.8,35.7 141,38 141.9,39.5 141.5,41.3 140,40.8 139.8,39 138.5,37.5 136.8,37 135.5,35.6 133,35.5 131,34.5',
+ '140.3,41.8 141.5,42.6 143.3,42 145.5,43.3 144.5,44 141.8,45.4 141.5,43.5 140.3,43 140,42.2',
+ '129.7,33 131,31.3 131.3,33.5 130.5,33.9',
+ '132.5,33 134,33.8 134.8,34.2 133,34 132.2,33.6',
+ '142,46 143.5,49 143,53.5 142,54 142,51 141.8,48',
+ '120.2,23 121,25.1 121.8,24.8 121.4,22.5 120.8,21.9',
+ '95.3,5.6 97.5,5.2 100.5,2.5 104,-1 106,-3.2 105.8,-5.8 103,-4 100.5,-1 98.5,1.5 97,3.5',
+ '105.2,-6.8 108.5,-6.5 110.5,-6.9 113,-6.9 114.5,-7.7 114.2,-8.7 110,-8.2 106.5,-7.4',
+ '109,1.5 110,1.7 111.5,2.5 113.5,3.5 115.8,5.2 117.5,7 119.2,5.2 117.5,3 118.5,1 117.5,-1 116,-3.5 114.5,-4 111.5,-3 110,-1.5 109,-0.5',
+ '119.5,-5.5 120.5,-2.8 119.8,0.5 121,1.3 123,0.8 125,1.5 124.5,-0.5 122,-0.8 123,-3.5 121,-3.5 122,-5 120.5,-5.5',
+ '131,-0.8 134,-0.8 138,-1.7 141,-2.6 145,-4.5 147.5,-6 147.5,-8 150.5,-10.3 148,-10 145,-7.8 143.5,-8.5 141,-9.1 138,-8.4 137.5,-5.5 133,-4 132.5,-2.5',
+ '120.5,18.5 122.2,18.4 122.5,16.5 121.5,14 124,12.8 123,13.8 120.6,14.2 120,16',
+ '122,7 123.5,8.5 125.5,9.8 126.5,7.5 125.5,5.8 124,6.5',
+ '79.8,9.8 81.5,8 81.8,7 80.6,5.9 80,6.5 79.8,8.5',
+ '49.3,-12 50.5,-15.5 49.5,-18 47.5,-24.5 45,-25.5 43.5,-22.5 44,-17 46.5,-15.5',
+ '-85,21.9 -82,23.2 -79.5,22.8 -77,21.5 -74.2,20.2 -77.5,19.9 -80,21.6 -83.5,22.2',
+ '-74.4,18.5 -72,19.9 -69.5,19.2 -68.4,18.5 -71,17.8',
+ '12.4,38 15.6,38.3 15.1,36.7 12.5,37.6',
+ '8.2,40.9 9.7,41 9.6,39.2 8.5,38.9',
+ '8.6,42.4 9.5,43 9.4,41.4',
+ '52,71 56,74 68,77 60,75 55,73.5'
+].map(mapP);
+var MAP_WATER = [
+ '28,41.2 29.5,41.2 31.5,41.1 35,42 38,41 41.5,41.5 41.5,43 38,44.5 37.5,45.5 35,45 34,46 33,45.5 31,46.5 30,45.5 29,44 28,42.7',
+ '47,45 49,46.5 53,46.8 53,45 51,44.5 51,42 53,41 53.5,40 54,37.5 51,36.7 49.5,37.5 49,40 50,40.5 48,42 47,43.5'
+].map(mapP);
+
+function mapPY(lat){ var p = lat*Math.PI/180; return -(180/Math.PI)*1.25*Math.log(Math.tan(Math.PI/4 + 0.4*p)); }
+function mapPath(polys){
+  return polys.map(function(poly){
+    return 'M' + poly.map(function(pt){ return pt[0].toFixed(2) + ' ' + mapPY(pt[1]).toFixed(2); }).join('L') + 'Z';
+  }).join('');
+}
+
+var MAP = {built:false, cx:10, cy:-30, w:360, off:{}, sel:null, anim:null, clusters:[], drag:null};
+
+function mapAspect(){
+  var s = document.getElementById('map-svg');
+  var W = s.clientWidth, H = s.clientHeight;
+  return (W > 0 && H > 0) ? W / H : 1.6;
+}
+function mapFit(lon0, lon1, lat0, lat1, pad){
+  var a = mapAspect();
+  var bw = lon1 - lon0, bh = mapPY(lat0) - mapPY(lat1);
+  var w = Math.max(bw, bh * a) * (pad || 1.1);
+  return {cx:(lon0+lon1)/2, cy:(mapPY(lat0)+mapPY(lat1))/2, w:Math.max(w, 10)};
+}
+var MAP_REGIONS = {
+  world:function(){ return mapFit(-170,190,-56,84,1.0); },
+  europe:function(){ return mapFit(-12,27,36,58,1.1); },
+  americas:function(){ return mapFit(-125,-66,26,50,1.15); },
+  asiapac:function(){ return mapFit(104,160,-38,42,1.12); }
+};
+
+function mapSetView(cx, cy, w){
+  var s = document.getElementById('map-svg');
+  if(!s) return;
+  var W = s.clientWidth || 600, H = s.clientHeight || 375;
+  MAP.cx = Math.max(-175, Math.min(185, cx));
+  MAP.cy = cy;
+  MAP.w = Math.max(8, Math.min(420, w));
+  var h = MAP.w * H / W;
+  s.setAttribute('viewBox', (MAP.cx - MAP.w/2) + ' ' + (MAP.cy - h/2) + ' ' + MAP.w + ' ' + h);
+  var u = MAP.w / W;
+  var pat = document.getElementById('m-stip');
+  if(pat){
+    var sp = 6 * u;
+    pat.setAttribute('width', sp); pat.setAttribute('height', sp);
+    var c = pat.firstChild; c.setAttribute('cx', sp/2); c.setAttribute('cy', sp/2); c.setAttribute('r', 0.95*u);
+  }
+  mapDrawPins();
+}
+function mapFly(t, dur){
+  if(MAP.anim) cancelAnimationFrame(MAP.anim);
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduce || !dur){ mapSetView(t.cx, t.cy, t.w); return; }
+  var a = {cx:MAP.cx, cy:MAP.cy, lw:Math.log(MAP.w)}, b = {cx:t.cx, cy:t.cy, lw:Math.log(t.w)};
+  var t0 = null;
+  function step(ts){
+    if(t0 === null) t0 = ts;
+    var k = Math.min(1, (ts - t0) / dur);
+    var e = k < .5 ? 2*k*k : 1 - Math.pow(-2*k + 2, 2) / 2;
+    mapSetView(a.cx + (b.cx - a.cx)*e, a.cy + (b.cy - a.cy)*e, Math.exp(a.lw + (b.lw - a.lw)*e));
+    if(k < 1) MAP.anim = requestAnimationFrame(step); else MAP.anim = null;
+  }
+  MAP.anim = requestAnimationFrame(step);
+}
+
+function mapCityItems(){
+  var by = {};
+  LIVE_EXH.forEach(function(e){
+    if(!MAP_XY[e.city]) return;
+    if(MAP.off[mapCat(e)]) return;
+    (by[e.city] = by[e.city] || {city:e.city, items:[]}).items.push(e);
+  });
+  return by;
+}
+
+function mapDrawPins(){
+  var s = document.getElementById('map-svg');
+  var g = document.getElementById('m-pins');
+  if(!s || !g) return;
+  var W = s.clientWidth || 600, H = s.clientHeight || 375;
+  var u = MAP.w / W, h = MAP.w * H / W;
+  var vx = MAP.cx - MAP.w/2, vy = MAP.cy - h/2;
+  var by = mapCityItems(), list = [];
+  for(var k in by){
+    var c = by[k], ll = MAP_XY[k];
+    c.x = ll[0]; c.y = mapPY(ll[1]);
+    c.px = (c.x - vx)/u; c.py = (c.y - vy)/u;
+    list.push(c);
+  }
+  list.sort(function(a,b){ return b.items.length - a.items.length; });
+  var cl = [];
+  list.forEach(function(c){
+    var hit = null;
+    for(var i=0;i<cl.length;i++){
+      var dx = cl[i].px - c.px, dy = cl[i].py - c.py;
+      if(dx*dx + dy*dy < 34*34){ hit = cl[i]; break; }
+    }
+    if(hit){ hit.members.push(c); hit.items = hit.items.concat(c.items); }
+    else cl.push({members:[c], items:c.items.slice(), x:c.x, y:c.y, px:c.px, py:c.py});
+  });
+  MAP.clusters = cl;
+  var out = '';
+  cl.forEach(function(c, idx){
+    var n = c.items.length, r = 10 + Math.min(11, Math.sqrt(n) * 2.6);
+    var counts = {};
+    c.items.forEach(function(e){ var q = mapCat(e); counts[q] = (counts[q]||0) + 1; });
+    var rr = r - 3, C = 2 * Math.PI * rr, acc = 0, arcs = '';
+    MAP_CATS.forEach(function(ct){
+      if(!counts[ct.k]) return;
+      var len = C * counts[ct.k] / n;
+      arcs += '<circle r="'+rr+'" fill="none" stroke="'+ct.c+'" stroke-width="6" stroke-dasharray="'+Math.max(0,len-1.2)+' '+(C-Math.max(0,len-1.2))+'" stroke-dashoffset="'+(-acc)+'" transform="rotate(-90)"/>';
+      acc += len;
+    });
+    var sel = MAP.sel && c.members.some(function(m){ return MAP.sel.indexOf(m.city) > -1; });
+    var names = c.members.map(function(m){ return m.city; }).join(', ');
+    out += '<g class="m-pin" data-i="'+idx+'" tabindex="0" role="button" aria-label="'+mapEsc(names)+': '+n+' exhibition'+(n>1?'s':'')+'" transform="translate('+c.x+' '+c.y+') scale('+u+')">'
+      + '<title>'+mapEsc(names)+' ('+n+')</title>'
+      + '<circle class="m-focus" r="'+(r+3)+'" fill="rgba(251,246,234,.9)" stroke="'+(sel?'#14264f':'rgba(20,38,79,0)')+'" stroke-width="'+(sel?2:0)+'"/>'
+      + '<circle r="'+(r-6)+'" fill="#fbf6ea"/>' + arcs
+      + (n > 1 ? '<text text-anchor="middle" y="3.6" font-size="'+(n>9?11:10)+'" fill="#14264f">'+n+'</text>' : '<circle r="2.6" fill="'+mapCatObj(mapCat(c.items[0])).c+'"/>')
+      + '</g>';
+  });
+  g.innerHTML = out;
+}
+
+function mapRenderPanel(){
+  var p = document.getElementById('map-panel');
+  if(!p) return;
+  var by = mapCityItems(), html = '';
+  if(MAP.sel && MAP.sel.length){
+    var items = LIVE_EXH.filter(function(e){ return MAP.sel.indexOf(e.city) > -1 && !MAP.off[mapCat(e)]; });
+    html += '<div class="mp-kicker">'+items.length+' exhibition'+(items.length===1?'':'s')+'</div>'
+          + '<div class="mp-h">'+mapEsc(MAP.sel.join(' \u00b7 '))+'</div><div class="mp-p">Tap one for dates, details and the museum link.</div>'
+          + '<button type="button" class="mp-clear" data-clear="1">All cities</button>';
+    items.forEach(function(e){
+      html += '<div class="mp-row" data-exh="'+e.id+'"><i class="mp-dot" style="background:'+mapCatObj(mapCat(e)).c+'"></i>'
+            + '<div class="mp-t"><b>'+mapEsc(e.title)+'</b><span>'+mapEsc(e.venue)+' &middot; '+mapEsc(e.dates)+'</span></div></div>';
+    });
+    if(!items.length) html += '<div class="mp-p">Nothing matches the colours you have switched on.</div>';
+  } else {
+    var arr = []; for(var k in by) arr.push(by[k]);
+    arr.sort(function(a,b){ return b.items.length - a.items.length; });
+    var total = arr.reduce(function(s,c){ return s + c.items.length; }, 0);
+    html += '<div class="mp-kicker">'+total+' exhibitions &middot; '+arr.length+' cities</div>'
+          + '<div class="mp-h">Pick a city</div><div class="mp-p">Or tap a pin on the map. Numbers show how many shows a pin holds; the ring shows the mix of media.</div>';
+    arr.forEach(function(c){ html += '<button type="button" class="mp-city" data-city="'+mapEsc(c.city)+'">'+mapEsc(c.city)+'<em>'+c.items.length+'</em></button>'; });
+  }
+  p.innerHTML = '<div class="map-panel-in">' + html + '</div>';
+}
+
+function mapSelect(cities, zoom){
+  MAP.sel = cities;
+  if(zoom && cities.length){
+    var lo0=999, lo1=-999, la0=999, la1=-999;
+    cities.forEach(function(c){ var ll = MAP_XY[c]; if(!ll) return; lo0=Math.min(lo0,ll[0]); lo1=Math.max(lo1,ll[0]); la0=Math.min(la0,ll[1]); la1=Math.max(la1,ll[1]); });
+    var padLon = Math.max(3, (lo1-lo0)*0.35), padLat = Math.max(2, (la1-la0)*0.35);
+    mapFly(mapFit(lo0-padLon, lo1+padLon, la0-padLat, la1+padLat, 1.2), 650);
+  } else { mapDrawPins(); }
+  mapRenderPanel();
+}
+
+function mapSetRegionBtn(name){
+  var bs = document.querySelectorAll('#map-wrap [data-region]');
+  for(var i=0;i<bs.length;i++){ bs[i].className = bs[i].getAttribute('data-region') === name ? 'on' : ''; }
+}
+
+function buildMap(){
+  var s = document.getElementById('map-svg');
+  if(!s || !s.clientWidth) return;
+  var landD = mapPath(MAP_LAND), waterD = mapPath(MAP_WATER), gr = '';
+  for(var lo=-180; lo<=180; lo+=30) gr += 'M'+lo+' '+mapPY(84)+'L'+lo+' '+mapPY(-56);
+  [-30,0,30,60].forEach(function(la){ gr += 'M-180 '+mapPY(la)+'L180 '+mapPY(la); });
+  s.innerHTML =
+    '<defs><pattern id="m-stip" patternUnits="userSpaceOnUse" width="2" height="2"><circle cx="1" cy="1" r=".4" fill="#14264f"/></pattern></defs>'
+  + '<path d="'+gr+'" fill="none" stroke="#14264f" stroke-opacity=".12" stroke-width="1" vector-effect="non-scaling-stroke"/>'
+  + '<path d="'+landD+'" fill="#f4ebdd" fill-opacity="1" stroke="none"/>'
+  + '<path d="'+landD+'" fill="url(#m-stip)" fill-opacity=".45" stroke="#14264f" stroke-opacity=".6" stroke-width="1" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>'
+  + '<path d="'+waterD+'" fill="#dce9f2" stroke="#14264f" stroke-opacity=".4" stroke-width="1" vector-effect="non-scaling-stroke"/>'
+  + '<g id="m-pins"></g>';
+  // legend
+  var lg = document.getElementById('map-legend');
+  lg.innerHTML = MAP_CATS.map(function(c){
+    return '<button type="button" class="mp-chip" data-cat="'+c.k+'"><i style="background:'+c.c+'"></i><b>'+c.pig+'</b><span>'+c.label+'</span></button>';
+  }).join('');
+  MAP.built = true;
+  var v = MAP_REGIONS.world();
+  mapSetView(v.cx, v.cy, v.w);
+  mapRenderPanel();
+  var foot = document.getElementById('map-foot');
+  if(foot) foot.textContent = 'Placed by museum city. Coastlines are simplified on purpose. Dates reviewed ' + REVIEWED + '.';
+
+  var wrap = document.getElementById('map-wrap');
+  wrap.addEventListener('click', function(ev){
+    if(MAP.drag && MAP.drag.moved) return;
+    var el = ev.target;
+    while(el && el !== wrap){
+      if(el.getAttribute){
+        var reg = el.getAttribute('data-region');
+        if(reg){ mapSetRegionBtn(reg); mapFly(MAP_REGIONS[reg](), 700); return; }
+        var cat = el.getAttribute('data-cat');
+        if(cat){ MAP.off[cat] = !MAP.off[cat]; el.className = 'mp-chip' + (MAP.off[cat] ? ' off' : ''); mapDrawPins(); mapRenderPanel(); return; }
+        var city = el.getAttribute('data-city');
+        if(city){ mapSelect([city], true); return; }
+        if(el.getAttribute('data-clear')){ MAP.sel = null; mapDrawPins(); mapRenderPanel(); return; }
+        var z = el.getAttribute('data-zoom');
+        if(z){ mapFly({cx:MAP.cx, cy:MAP.cy, w: z === 'in' ? MAP.w * 0.6 : MAP.w / 0.6}, 350); return; }
+        if(el.getAttribute('data-i') !== null && el.getAttribute('class') && el.getAttribute('class').indexOf('m-pin') > -1){
+          var c = MAP.clusters[parseInt(el.getAttribute('data-i'), 10)];
+          if(c) mapSelect(c.members.map(function(m){ return m.city; }), c.members.length > 1);
+          return;
+        }
+      }
+      el = el.parentNode;
+    }
+  });
+  s.addEventListener('keydown', function(ev){
+    if(ev.key !== 'Enter' && ev.key !== ' ') return;
+    var el = ev.target;
+    if(el && el.getAttribute && el.getAttribute('data-i') !== null){
+      ev.preventDefault();
+      var c = MAP.clusters[parseInt(el.getAttribute('data-i'), 10)];
+      if(c) mapSelect(c.members.map(function(m){ return m.city; }), c.members.length > 1);
+    }
+  });
+  s.addEventListener('pointerdown', function(ev){
+    if(ev.pointerType === 'mouse' && ev.button !== 0) return;
+    MAP.drag = {x:ev.clientX, y:ev.clientY, cx:MAP.cx, cy:MAP.cy, moved:false};
+  });
+  window.addEventListener('pointermove', function(ev){
+    var d = MAP.drag; if(!d) return;
+    var dx = ev.clientX - d.x, dy = ev.clientY - d.y;
+    if(Math.abs(dx) + Math.abs(dy) > 6) d.moved = true;
+    if(d.moved){
+      if(MAP.anim){ cancelAnimationFrame(MAP.anim); MAP.anim = null; }
+      var u = MAP.w / (s.clientWidth || 600);
+      mapSetView(d.cx - dx*u, d.cy - dy*u, MAP.w);
+    }
+  });
+  window.addEventListener('pointerup', function(){ if(MAP.drag){ setTimeout(function(){ MAP.drag = null; }, 0); } });
+  window.addEventListener('resize', function(){ if(MAP.built) mapSetView(MAP.cx, MAP.cy, MAP.w); });
+}
+
+function renderMap(){
+  if(!MAP.built){ buildMap(); return; }
+  mapSetView(MAP.cx, MAP.cy, MAP.w);
+  mapRenderPanel();
+}
+
+function renderHome(){
+  var must = LIVE_EXH.filter(function(e){return e.home;});
+  if(must.length < 4) must = must.concat(LIVE_EXH.filter(function(e){return e.must && !e.home;})).slice(0,4);
+  must = must.slice(0,4);
+  var hm = document.getElementById('home-must');
+  if(hm) hm.innerHTML = must.map(function(e){return exhRow(e,true);}).join('');
+
+  var s = LIVE_OPP.filter(function(o){return o.iso;}).slice().sort(function(a,b){return new Date(a.iso)-new Date(b.iso);}).slice(0,4);
+  var ho = document.getElementById('home-opp-list');
+  if(ho) ho.innerHTML = s.map(oppRow).join('');
+  var hm2 = document.getElementById('home-opp-mob');
+  if(hm2) hm2.innerHTML = s.map(oppMob).join('');
+  try { renderMap(); } catch(err) { if(window.console) console.error('map', err); }
+}
+
+function renderExh(filter){
+  var citySet = {};
+  LIVE_EXH.forEach(function(e){ citySet[e.city]=1; });
+  var cities = ['All'].concat(Object.keys(citySet).sort());
+  var ef = document.getElementById('exh-filters');
+  if(ef){
+    ef.innerHTML = cities.map(function(city){
+      var a = (!filter&&city==='All')||(filter===city) ? ' active':'';
+      return '<button class="filter-btn'+a+'" data-city="'+(city==='All'?'':city)+'">'+(city==='All'?'All cities':city)+'</button>';
+    }).join('');
+  }
+  var filtered = filter ? LIVE_EXH.filter(function(e){return e.city===filter;}) : LIVE_EXH;
+  var ec = document.getElementById('exh-count');
+  if(ec) ec.textContent = filtered.length+' exhibitions \u00b7 reviewed '+REVIEWED;
+  var el = document.getElementById('exh-list');
+  if(el) el.innerHTML = filtered.map(function(e){return exhRow(e,false);}).join('');
+}
+
+function renderOpp(filter){
+  var typeSet = {};
+  LIVE_OPP.forEach(function(o){ typeSet[o.type]=1; });
+  var types = ['All'].concat(Object.keys(typeSet).sort());
+  var of = document.getElementById('opp-filters');
+  if(of){
+    of.innerHTML = types.map(function(t){
+      var a = (!filter&&t==='All')||(filter===t) ? ' active':'';
+      return '<button class="filter-btn'+a+'" data-type="'+(t==='All'?'':t)+'">'+(t==='All'?'All types':t)+'</button>';
+    }).join('');
+  }
+  var filtered = filter ? LIVE_OPP.filter(function(o){return o.type===filter;}) : LIVE_OPP;
+  var oc = document.getElementById('opp-count');
+  if(oc) oc.textContent = filtered.length+' opportunities \u00b7 reviewed '+REVIEWED;
+  var ol = document.getElementById('opp-list');
+  if(ol) ol.innerHTML = filtered.map(oppRow).join('');
+  var om = document.getElementById('opp-mob-list');
+  if(om) om.innerHTML = filtered.map(oppMob).join('');
+}
+
+function openModal(type, id){
+  var overlay = document.getElementById('overlay');
+  if(!overlay) return;
+  var item = null;
+  var i;
+  if(type==='exh'){
+    for(i=0;i<window.EXH.length;i++){ if(EXH[i].id===id){item=EXH[i];break;} }
+    if(!item) return;
+    document.getElementById('modal-eyebrow').textContent = item.city+' - '+item.country;
+    document.getElementById('modal-title').textContent = item.title;
+    document.getElementById('modal-meta').innerHTML =
+      '<div class="modal-meta-item"><label>Venue</label><span>'+item.venue+'</span></div>'
+      +'<div class="modal-meta-item"><label>Dates</label><span>'+item.dates+'</span></div>'
+      +'<div class="modal-meta-item"><label>Category</label><span>'+item.tag+'</span></div>'
+      +'<div class="modal-meta-item"><label>Verified</label><span>'+item.verified+'</span></div>';
+    document.getElementById('modal-desc').textContent = item.desc;
+    document.getElementById('modal-action-btn').textContent = 'Visit exhibition';
+    document.getElementById('modal-action-btn').setAttribute('data-url', item.url);
+  } else {
+    for(i=0;i<window.OPP.length;i++){ if(OPP[i].id===id){item=OPP[i];break;} }
+    if(!item) return;
+    document.getElementById('modal-eyebrow').textContent = item.type+' - '+item.country;
+    document.getElementById('modal-title').textContent = item.title;
+    document.getElementById('modal-meta').innerHTML =
+      '<div class="modal-meta-item"><label>Organisation</label><span>'+item.org+'</span></div>'
+      +'<div class="modal-meta-item"><label>Deadline</label><span>'+item.deadline+'</span></div>'
+      +'<div class="modal-meta-item"><label>Award</label><span>'+item.award+'</span></div>'
+      +'<div class="modal-meta-item"><label>Type</label><span>'+item.type+'</span></div>';
+    document.getElementById('modal-desc').textContent = item.desc;
+    document.getElementById('modal-action-btn').textContent = 'Apply now';
+    document.getElementById('modal-action-btn').setAttribute('data-url', item.url);
+  }
+  overlay.style.display = 'flex';
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(){
+  var overlay = document.getElementById('overlay');
+  if(overlay) overlay.style.display = 'none';
+  document.body.style.overflow = '';
+}
+
+// ALL CLICK EVENTS - single listener, no inline onclick
+document.addEventListener('click', function(ev){
+  var t = ev.target;
+
+  // Nav links
+  if(t.id==='nl-home'||t.id==='btn-home-logo') { showPage('home'); return; }
+  if(t.id==='nl-exh') { showPage('exh'); return; }
+  if(t.id==='nl-opp') { showPage('opp'); return; }
+  if(t.id==='nl-rights') { showPage('rights'); return; }
+  if(t.id==='nl-about') { showPage('about'); return; }
+
+  // Hero buttons
+  if(t.id==='btn-exh') { showPage('exh'); return; }
+  if(t.id==='btn-opp') { showPage('opp'); return; }
+  if(t.id==='btn-all-opp') { showPage('opp'); return; }
+
+  // Footer links
+  if(t.id==='ft-home') { showPage('home'); return; }
+  if(t.id==='ft-exh') { showPage('exh'); return; }
+  if(t.id==='ft-opp') { showPage('opp'); return; }
+  if(t.id==='ft-rights') { showPage('rights'); return; }
+  if(t.id==='ft-about') { showPage('about'); return; }
+  if(t.id==='ft-legal') { showPage('legal'); return; }
+
+  // Modal close
+  if(t.id==='modal-close-btn'||t.id==='overlay') { closeModal(); return; }
+
+  // Modal action button
+  if(t.id==='modal-action-btn') {
+    var url = t.getAttribute('data-url');
+    if(url) window.open(url,'_blank');
+    return;
+  }
+
+  // Newsletter
+  if(t.id==='nl-submit-btn') { nlsub(); return; }
+
+  // Filter buttons
+  if(t.classList.contains('filter-btn')) {
+    var city = t.getAttribute('data-city');
+    var type = t.getAttribute('data-type');
+    if(city!==null) { renderExh(city||null); return; }
+    if(type!==null) { renderOpp(type||null); return; }
+  }
+
+  // Walk up for data-exh / data-opp
+  var el = t;
+  while(el && el !== document.body) {
+    if(el.getAttribute){
+      var exhId = el.getAttribute('data-exh');
+      var oppId = el.getAttribute('data-opp');
+      var goTo = el.getAttribute('data-go');
+      if(goTo) { showPage(goTo); return; }
+      if(exhId) { openModal('exh', parseInt(exhId)); return; }
+      if(oppId) { openModal('opp', parseInt(oppId)); return; }
+    }
+    el = el.parentNode;
+  }
+});
+
+// Newsletter submit
+function nlsub(){
+  var email = document.getElementById('nl-email').value.trim();
+  if(!email || email.indexOf('@')<0) return;
+  var btn = document.getElementById('nl-submit-btn');
+  if(btn){ btn.textContent='...'; btn.disabled=true; }
+  fetch('https://artatlas.beehiiv.com/subscribe',{
+    method:'POST',
+    headers:{'Content-Type':'application/x-www-form-urlencoded'},
+    body:'email='+encodeURIComponent(email),
+    mode:'no-cors'
+  }).finally(function(){
+    var box = document.getElementById('nl-box');
+    if(box) box.innerHTML = '<div style="text-align:center;padding:40px 0">'
+      + '<div style="font-size:32px;font-style:italic;color:rgba(20,38,79,0.5);margin-bottom:12px">You are in.</div>'
+      + '<div style="font-family:Inter,sans-serif;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:rgba(20,38,79,0.2)">Welcome to Artatlas</div>'
+      + '</div>';
+  });
+}
+
+// INIT
+(function(){
+  var pids = ['p-home','p-exh','p-opp','p-rights','p-about','p-legal'];
+  var i;
+  for(i=0;i<pids.length;i++){
+    var el = document.getElementById(pids[i]);
+    if(el) el.style.display='none';
+  }
+  setStats();
+  var h = (location.hash || '').replace('#','');
+  if(h && document.getElementById('p-'+h) && h !== 'home'){ showPage(h); }
+  else { document.getElementById('p-home').style.display='block'; renderHome(); }
+})();
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Artatlas — Every Opportunity. Every Exhibition.</title>
 <meta name="description" content="Artatlas curates the world's best art exhibitions and opportunities for artists — residencies, grants, open calls and the exhibitions worth travelling for. Updated weekly.">
 
 <!-- Open Graph -->
